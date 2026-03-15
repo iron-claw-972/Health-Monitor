@@ -1,0 +1,932 @@
+Subsystem,Attribute Name,Source Channel,Data Type,Severity Category,Visibility Category
+Drivetrain,/Drive/Gyro/AccelerationX,NT:/AdvantageKit/Drive/Gyro/AccelerationX,double,Functional,Hide
+Drivetrain,/Drive/Gyro/AccelerationY,NT:/AdvantageKit/Drive/Gyro/AccelerationY,double,Functional,Hide
+Drivetrain,/Drive/Gyro/Connected,NT:/AdvantageKit/Drive/Gyro/Connected,boolean,Functional,Hide
+Drivetrain,/Drive/Gyro/OdometryYawPositions,NT:/AdvantageKit/Drive/Gyro/OdometryYawPositions,struct:Rotation2d[],Functional,Hide
+Drivetrain,/Drive/Gyro/OdometryYawTimestamps,NT:/AdvantageKit/Drive/Gyro/OdometryYawTimestamps,double[],Functional,Hide
+Drivetrain,/Drive/Gyro/YawPosition,NT:/AdvantageKit/Drive/Gyro/YawPosition,struct:Rotation2d,Functional,Hide
+Drivetrain,/Drive/Gyro/YawVelocityRadPerSec,NT:/AdvantageKit/Drive/Gyro/YawVelocityRadPerSec,double,Functional,Hide
+Drivetrain,/Drive/Module0/DriveAppliedVolts,NT:/AdvantageKit/Drive/Module0/DriveAppliedVolts,double,Functional,Hide
+Drivetrain,/Drive/Module0/DriveConnected,NT:/AdvantageKit/Drive/Module0/DriveConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module0/DriveCurrentAmps,NT:/AdvantageKit/Drive/Module0/DriveCurrentAmps,double,Warning,Display
+Drivetrain,/Drive/Module0/DrivePositionRad,NT:/AdvantageKit/Drive/Module0/DrivePositionRad,double,Functional,Hide
+Drivetrain,/Drive/Module0/DriveVelocityRadPerSec,NT:/AdvantageKit/Drive/Module0/DriveVelocityRadPerSec,double,Functional,Hide
+Drivetrain,/Drive/Module0/EncoderOffset,NT:/AdvantageKit/Drive/Module0/EncoderOffset,double,Functional,Hide
+Drivetrain,/Drive/Module0/OdometryDrivePositionsRad,NT:/AdvantageKit/Drive/Module0/OdometryDrivePositionsRad,double[],Functional,Hide
+Drivetrain,/Drive/Module0/OdometryTimestamps,NT:/AdvantageKit/Drive/Module0/OdometryTimestamps,double[],Functional,Hide
+Drivetrain,/Drive/Module0/OdometryTurnPositions,NT:/AdvantageKit/Drive/Module0/OdometryTurnPositions,struct:Rotation2d[],Functional,Hide
+Drivetrain,/Drive/Module0/TurnAbsolutePosition,NT:/AdvantageKit/Drive/Module0/TurnAbsolutePosition,struct:Rotation2d,Functional,Hide
+Drivetrain,/Drive/Module0/TurnAppliedVolts,NT:/AdvantageKit/Drive/Module0/TurnAppliedVolts,double,Functional,Hide
+Drivetrain,/Drive/Module0/TurnConnected,NT:/AdvantageKit/Drive/Module0/TurnConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module0/TurnCurrentAmps,NT:/AdvantageKit/Drive/Module0/TurnCurrentAmps,double,Warning,Display
+Drivetrain,/Drive/Module0/TurnEncoderConnected,NT:/AdvantageKit/Drive/Module0/TurnEncoderConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module0/TurnPosition,NT:/AdvantageKit/Drive/Module0/TurnPosition,struct:Rotation2d,Functional,Hide
+Drivetrain,/Drive/Module0/TurnVelocityRadPerSec,NT:/AdvantageKit/Drive/Module0/TurnVelocityRadPerSec,double,Functional,Hide
+Drivetrain,/Drive/Module1/DriveAppliedVolts,NT:/AdvantageKit/Drive/Module1/DriveAppliedVolts,double,Functional,Hide
+Drivetrain,/Drive/Module1/DriveConnected,NT:/AdvantageKit/Drive/Module1/DriveConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module1/DriveCurrentAmps,NT:/AdvantageKit/Drive/Module1/DriveCurrentAmps,double,Warning,Display
+Drivetrain,/Drive/Module1/DrivePositionRad,NT:/AdvantageKit/Drive/Module1/DrivePositionRad,double,Functional,Hide
+Drivetrain,/Drive/Module1/DriveVelocityRadPerSec,NT:/AdvantageKit/Drive/Module1/DriveVelocityRadPerSec,double,Functional,Hide
+Drivetrain,/Drive/Module1/EncoderOffset,NT:/AdvantageKit/Drive/Module1/EncoderOffset,double,Functional,Hide
+Drivetrain,/Drive/Module1/OdometryDrivePositionsRad,NT:/AdvantageKit/Drive/Module1/OdometryDrivePositionsRad,double[],Functional,Hide
+Drivetrain,/Drive/Module1/OdometryTimestamps,NT:/AdvantageKit/Drive/Module1/OdometryTimestamps,double[],Functional,Hide
+Drivetrain,/Drive/Module1/OdometryTurnPositions,NT:/AdvantageKit/Drive/Module1/OdometryTurnPositions,struct:Rotation2d[],Functional,Hide
+Drivetrain,/Drive/Module1/TurnAbsolutePosition,NT:/AdvantageKit/Drive/Module1/TurnAbsolutePosition,struct:Rotation2d,Functional,Hide
+Drivetrain,/Drive/Module1/TurnAppliedVolts,NT:/AdvantageKit/Drive/Module1/TurnAppliedVolts,double,Functional,Hide
+Drivetrain,/Drive/Module1/TurnConnected,NT:/AdvantageKit/Drive/Module1/TurnConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module1/TurnCurrentAmps,NT:/AdvantageKit/Drive/Module1/TurnCurrentAmps,double,Warning,Display
+Drivetrain,/Drive/Module1/TurnEncoderConnected,NT:/AdvantageKit/Drive/Module1/TurnEncoderConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module1/TurnPosition,NT:/AdvantageKit/Drive/Module1/TurnPosition,struct:Rotation2d,Functional,Hide
+Drivetrain,/Drive/Module1/TurnVelocityRadPerSec,NT:/AdvantageKit/Drive/Module1/TurnVelocityRadPerSec,double,Functional,Hide
+Drivetrain,/Drive/Module2/DriveAppliedVolts,NT:/AdvantageKit/Drive/Module2/DriveAppliedVolts,double,Functional,Hide
+Drivetrain,/Drive/Module2/DriveConnected,NT:/AdvantageKit/Drive/Module2/DriveConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module2/DriveCurrentAmps,NT:/AdvantageKit/Drive/Module2/DriveCurrentAmps,double,Warning,Display
+Drivetrain,/Drive/Module2/DrivePositionRad,NT:/AdvantageKit/Drive/Module2/DrivePositionRad,double,Functional,Hide
+Drivetrain,/Drive/Module2/DriveVelocityRadPerSec,NT:/AdvantageKit/Drive/Module2/DriveVelocityRadPerSec,double,Functional,Hide
+Drivetrain,/Drive/Module2/EncoderOffset,NT:/AdvantageKit/Drive/Module2/EncoderOffset,double,Functional,Hide
+Drivetrain,/Drive/Module2/OdometryDrivePositionsRad,NT:/AdvantageKit/Drive/Module2/OdometryDrivePositionsRad,double[],Functional,Hide
+Drivetrain,/Drive/Module2/OdometryTimestamps,NT:/AdvantageKit/Drive/Module2/OdometryTimestamps,double[],Functional,Hide
+Drivetrain,/Drive/Module2/OdometryTurnPositions,NT:/AdvantageKit/Drive/Module2/OdometryTurnPositions,struct:Rotation2d[],Functional,Hide
+Drivetrain,/Drive/Module2/TurnAbsolutePosition,NT:/AdvantageKit/Drive/Module2/TurnAbsolutePosition,struct:Rotation2d,Functional,Hide
+Drivetrain,/Drive/Module2/TurnAppliedVolts,NT:/AdvantageKit/Drive/Module2/TurnAppliedVolts,double,Functional,Hide
+Drivetrain,/Drive/Module2/TurnConnected,NT:/AdvantageKit/Drive/Module2/TurnConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module2/TurnCurrentAmps,NT:/AdvantageKit/Drive/Module2/TurnCurrentAmps,double,Warning,Display
+Drivetrain,/Drive/Module2/TurnEncoderConnected,NT:/AdvantageKit/Drive/Module2/TurnEncoderConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module2/TurnPosition,NT:/AdvantageKit/Drive/Module2/TurnPosition,struct:Rotation2d,Functional,Hide
+Drivetrain,/Drive/Module2/TurnVelocityRadPerSec,NT:/AdvantageKit/Drive/Module2/TurnVelocityRadPerSec,double,Functional,Hide
+Drivetrain,/Drive/Module3/DriveAppliedVolts,NT:/AdvantageKit/Drive/Module3/DriveAppliedVolts,double,Functional,Hide
+Drivetrain,/Drive/Module3/DriveConnected,NT:/AdvantageKit/Drive/Module3/DriveConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module3/DriveCurrentAmps,NT:/AdvantageKit/Drive/Module3/DriveCurrentAmps,double,Warning,Display
+Drivetrain,/Drive/Module3/DrivePositionRad,NT:/AdvantageKit/Drive/Module3/DrivePositionRad,double,Functional,Hide
+Drivetrain,/Drive/Module3/DriveVelocityRadPerSec,NT:/AdvantageKit/Drive/Module3/DriveVelocityRadPerSec,double,Functional,Hide
+Drivetrain,/Drive/Module3/EncoderOffset,NT:/AdvantageKit/Drive/Module3/EncoderOffset,double,Functional,Hide
+Drivetrain,/Drive/Module3/OdometryDrivePositionsRad,NT:/AdvantageKit/Drive/Module3/OdometryDrivePositionsRad,double[],Functional,Hide
+Drivetrain,/Drive/Module3/OdometryTimestamps,NT:/AdvantageKit/Drive/Module3/OdometryTimestamps,double[],Functional,Hide
+Drivetrain,/Drive/Module3/OdometryTurnPositions,NT:/AdvantageKit/Drive/Module3/OdometryTurnPositions,struct:Rotation2d[],Functional,Hide
+Drivetrain,/Drive/Module3/TurnAbsolutePosition,NT:/AdvantageKit/Drive/Module3/TurnAbsolutePosition,struct:Rotation2d,Functional,Hide
+Drivetrain,/Drive/Module3/TurnAppliedVolts,NT:/AdvantageKit/Drive/Module3/TurnAppliedVolts,double,Functional,Hide
+Drivetrain,/Drive/Module3/TurnConnected,NT:/AdvantageKit/Drive/Module3/TurnConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module3/TurnCurrentAmps,NT:/AdvantageKit/Drive/Module3/TurnCurrentAmps,double,Warning,Display
+Drivetrain,/Drive/Module3/TurnEncoderConnected,NT:/AdvantageKit/Drive/Module3/TurnEncoderConnected,boolean,Functional,Display
+Drivetrain,/Drive/Module3/TurnPosition,NT:/AdvantageKit/Drive/Module3/TurnPosition,struct:Rotation2d,Functional,Hide
+Drivetrain,/Drive/Module3/TurnVelocityRadPerSec,NT:/AdvantageKit/Drive/Module3/TurnVelocityRadPerSec,double,Functional,Hide
+Drivetrain,/DriverStation/AllianceStation,NT:/AdvantageKit/DriverStation/AllianceStation,int64,Functional,Hide
+Drivetrain,/DriverStation/Autonomous,NT:/AdvantageKit/DriverStation/Autonomous,boolean,Functional,Hide
+Drivetrain,/DriverStation/DSAttached,NT:/AdvantageKit/DriverStation/DSAttached,boolean,Functional,Hide
+Drivetrain,/DriverStation/EmergencyStop,NT:/AdvantageKit/DriverStation/EmergencyStop,boolean,Fault,Display
+Drivetrain,/DriverStation/Enabled,NT:/AdvantageKit/DriverStation/Enabled,boolean,Functional,Hide
+Drivetrain,/DriverStation/EventName,NT:/AdvantageKit/DriverStation/EventName,string,Functional,Hide
+Drivetrain,/DriverStation/FMSAttached,NT:/AdvantageKit/DriverStation/FMSAttached,boolean,Functional,Hide
+Drivetrain,/DriverStation/GameSpecificMessage,NT:/AdvantageKit/DriverStation/GameSpecificMessage,string,Functional,Hide
+Drivetrain,/DriverStation/Joystick0/AxisTypes,NT:/AdvantageKit/DriverStation/Joystick0/AxisTypes,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick0/AxisValues,NT:/AdvantageKit/DriverStation/Joystick0/AxisValues,float[],Functional,Remove
+Drivetrain,/DriverStation/Joystick0/ButtonCount,NT:/AdvantageKit/DriverStation/Joystick0/ButtonCount,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick0/ButtonValues,NT:/AdvantageKit/DriverStation/Joystick0/ButtonValues,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick0/Name,NT:/AdvantageKit/DriverStation/Joystick0/Name,string,Functional,Remove
+Drivetrain,/DriverStation/Joystick0/POVs,NT:/AdvantageKit/DriverStation/Joystick0/POVs,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick0/Type,NT:/AdvantageKit/DriverStation/Joystick0/Type,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick0/Xbox,NT:/AdvantageKit/DriverStation/Joystick0/Xbox,boolean,Functional,Remove
+Drivetrain,/DriverStation/Joystick1/AxisTypes,NT:/AdvantageKit/DriverStation/Joystick1/AxisTypes,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick1/AxisValues,NT:/AdvantageKit/DriverStation/Joystick1/AxisValues,float[],Functional,Remove
+Drivetrain,/DriverStation/Joystick1/ButtonCount,NT:/AdvantageKit/DriverStation/Joystick1/ButtonCount,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick1/ButtonValues,NT:/AdvantageKit/DriverStation/Joystick1/ButtonValues,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick1/Name,NT:/AdvantageKit/DriverStation/Joystick1/Name,string,Functional,Remove
+Drivetrain,/DriverStation/Joystick1/POVs,NT:/AdvantageKit/DriverStation/Joystick1/POVs,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick1/Type,NT:/AdvantageKit/DriverStation/Joystick1/Type,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick1/Xbox,NT:/AdvantageKit/DriverStation/Joystick1/Xbox,boolean,Functional,Remove
+Drivetrain,/DriverStation/Joystick2/AxisTypes,NT:/AdvantageKit/DriverStation/Joystick2/AxisTypes,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick2/AxisValues,NT:/AdvantageKit/DriverStation/Joystick2/AxisValues,float[],Functional,Remove
+Drivetrain,/DriverStation/Joystick2/ButtonCount,NT:/AdvantageKit/DriverStation/Joystick2/ButtonCount,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick2/ButtonValues,NT:/AdvantageKit/DriverStation/Joystick2/ButtonValues,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick2/Name,NT:/AdvantageKit/DriverStation/Joystick2/Name,string,Functional,Remove
+Drivetrain,/DriverStation/Joystick2/POVs,NT:/AdvantageKit/DriverStation/Joystick2/POVs,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick2/Type,NT:/AdvantageKit/DriverStation/Joystick2/Type,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick2/Xbox,NT:/AdvantageKit/DriverStation/Joystick2/Xbox,boolean,Functional,Remove
+Drivetrain,/DriverStation/Joystick3/AxisTypes,NT:/AdvantageKit/DriverStation/Joystick3/AxisTypes,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick3/AxisValues,NT:/AdvantageKit/DriverStation/Joystick3/AxisValues,float[],Functional,Remove
+Drivetrain,/DriverStation/Joystick3/ButtonCount,NT:/AdvantageKit/DriverStation/Joystick3/ButtonCount,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick3/ButtonValues,NT:/AdvantageKit/DriverStation/Joystick3/ButtonValues,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick3/Name,NT:/AdvantageKit/DriverStation/Joystick3/Name,string,Functional,Remove
+Drivetrain,/DriverStation/Joystick3/POVs,NT:/AdvantageKit/DriverStation/Joystick3/POVs,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick3/Type,NT:/AdvantageKit/DriverStation/Joystick3/Type,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick3/Xbox,NT:/AdvantageKit/DriverStation/Joystick3/Xbox,boolean,Functional,Remove
+Drivetrain,/DriverStation/Joystick4/AxisTypes,NT:/AdvantageKit/DriverStation/Joystick4/AxisTypes,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick4/AxisValues,NT:/AdvantageKit/DriverStation/Joystick4/AxisValues,float[],Functional,Remove
+Drivetrain,/DriverStation/Joystick4/ButtonCount,NT:/AdvantageKit/DriverStation/Joystick4/ButtonCount,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick4/ButtonValues,NT:/AdvantageKit/DriverStation/Joystick4/ButtonValues,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick4/Name,NT:/AdvantageKit/DriverStation/Joystick4/Name,string,Functional,Remove
+Drivetrain,/DriverStation/Joystick4/POVs,NT:/AdvantageKit/DriverStation/Joystick4/POVs,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick4/Type,NT:/AdvantageKit/DriverStation/Joystick4/Type,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick4/Xbox,NT:/AdvantageKit/DriverStation/Joystick4/Xbox,boolean,Functional,Remove
+Drivetrain,/DriverStation/Joystick5/AxisTypes,NT:/AdvantageKit/DriverStation/Joystick5/AxisTypes,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick5/AxisValues,NT:/AdvantageKit/DriverStation/Joystick5/AxisValues,float[],Functional,Remove
+Drivetrain,/DriverStation/Joystick5/ButtonCount,NT:/AdvantageKit/DriverStation/Joystick5/ButtonCount,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick5/ButtonValues,NT:/AdvantageKit/DriverStation/Joystick5/ButtonValues,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick5/Name,NT:/AdvantageKit/DriverStation/Joystick5/Name,string,Functional,Remove
+Drivetrain,/DriverStation/Joystick5/POVs,NT:/AdvantageKit/DriverStation/Joystick5/POVs,int64[],Functional,Remove
+Drivetrain,/DriverStation/Joystick5/Type,NT:/AdvantageKit/DriverStation/Joystick5/Type,int64,Functional,Remove
+Drivetrain,/DriverStation/Joystick5/Xbox,NT:/AdvantageKit/DriverStation/Joystick5/Xbox,boolean,Functional,Remove
+Drivetrain,/DriverStation/MatchNumber,NT:/AdvantageKit/DriverStation/MatchNumber,int64,Functional,Hide
+Drivetrain,/DriverStation/MatchTime,NT:/AdvantageKit/DriverStation/MatchTime,double,Functional,Hide
+Drivetrain,/DriverStation/MatchType,NT:/AdvantageKit/DriverStation/MatchType,int64,Functional,Remove
+Drivetrain,/DriverStation/ReplayNumber,NT:/AdvantageKit/DriverStation/ReplayNumber,int64,Functional,Hide
+Drivetrain,/DriverStation/Test,NT:/AdvantageKit/DriverStation/Test,boolean,Functional,Hide
+Shooter,/Hood/MotorCurrent,NT:/AdvantageKit/Hood/MotorCurrent,double,Warning,Display
+Shooter,/Hood/PositionDeg,NT:/AdvantageKit/Hood/PositionDeg,double,Functional,Hide
+Shooter,/Hood/VelocityRadPerSec,NT:/AdvantageKit/Hood/VelocityRadPerSec,double,Functional,Hide
+Intake,/Intake/LeftCurrent,NT:/AdvantageKit/Intake/LeftCurrent,double,Warning,Display
+Intake,/Intake/LeftPosition,NT:/AdvantageKit/Intake/LeftPosition,double,Functional,Hide
+Intake,/Intake/RightCurrent,NT:/AdvantageKit/Intake/RightCurrent,double,Warning,Display
+Intake,/Intake/RightPosition,NT:/AdvantageKit/Intake/RightPosition,double,Functional,Hide
+Intake,/Intake/RollerVelocity,NT:/AdvantageKit/Intake/RollerVelocity,double,Functional,Hide
+Climber,/LinearClimb/MotorCurrent,NT:/AdvantageKit/LinearClimb/MotorCurrent,double,Warning,Display
+Climber,/LinearClimb/PositionMeters,NT:/AdvantageKit/LinearClimb/PositionMeters,double,Functional,Hide
+Climber,/LinearClimb/Power,NT:/AdvantageKit/LinearClimb/Power,double,Functional,Hide
+Power Subsystem,/PowerDistribution/ChannelCount,NT:/AdvantageKit/PowerDistribution/ChannelCount,int64,Functional,Hide
+Power Subsystem,/PowerDistribution/ChannelCurrent,NT:/AdvantageKit/PowerDistribution/ChannelCurrent,double[],Warning,Display
+Power Subsystem,/PowerDistribution/Faults,NT:/AdvantageKit/PowerDistribution/Faults,int64,Fault,Display
+Power Subsystem,/PowerDistribution/StickyFaults,NT:/AdvantageKit/PowerDistribution/StickyFaults,int64,Fault,Display
+Power Subsystem,/PowerDistribution/Temperature,NT:/AdvantageKit/PowerDistribution/Temperature,double,Warning,Display
+Power Subsystem,/PowerDistribution/TotalCurrent,NT:/AdvantageKit/PowerDistribution/TotalCurrent,double,Warning,Display
+Power Subsystem,/PowerDistribution/TotalEnergy,NT:/AdvantageKit/PowerDistribution/TotalEnergy,double,Functional,Hide
+Power Subsystem,/PowerDistribution/TotalPower,NT:/AdvantageKit/PowerDistribution/TotalPower,double,Functional,Hide
+Power Subsystem,/PowerDistribution/Voltage,NT:/AdvantageKit/PowerDistribution/Voltage,double,Warning,Display
+972_Valence_Platform,/RadioStatus/Connected,NT:/AdvantageKit/RadioStatus/Connected,boolean,Functional,Display
+972_Valence_Platform,/RadioStatus/Status,NT:/AdvantageKit/RadioStatus/Status,json,Functional,Display
+972_Valence_Platform,/RealOutputs/Alerts/.type,NT:/AdvantageKit/RealOutputs/Alerts/.type,string,Functional,Remove
+972_Valence_Platform,/RealOutputs/Alerts/errors,NT:/AdvantageKit/RealOutputs/Alerts/errors,string[],Fault,Display
+972_Valence_Platform,/RealOutputs/Alerts/infos,NT:/AdvantageKit/RealOutputs/Alerts/infos,string[],Functional,Hide
+972_Valence_Platform,/RealOutputs/Alerts/warnings,NT:/AdvantageKit/RealOutputs/Alerts/warnings,string[],Warning,Display
+Other,/RealOutputs/AlignZones,NT:/AdvantageKit/RealOutputs/AlignZones,struct:Rectangle2d[],Functional,Hide
+Other,/RealOutputs/Angle 0,NT:/AdvantageKit/RealOutputs/Angle 0,double,Functional,Hide
+Other,/RealOutputs/Angle 1,NT:/AdvantageKit/RealOutputs/Angle 1,double,Functional,Hide
+Other,/RealOutputs/Angle 2,NT:/AdvantageKit/RealOutputs/Angle 2,double,Functional,Hide
+Other,/RealOutputs/Angle 3,NT:/AdvantageKit/RealOutputs/Angle 3,double,Functional,Hide
+Vision,/RealOutputs/AprilTags,NT:/AdvantageKit/RealOutputs/AprilTags,struct:Pose3d[],Functional,Hide
+Other,/RealOutputs/Auto/ChassisSpeeds,NT:/AdvantageKit/RealOutputs/Auto/ChassisSpeeds,struct:ChassisSpeeds,Functional,Hide
+Other,/RealOutputs/ComponentPoses,NT:/AdvantageKit/RealOutputs/ComponentPoses,struct:Pose3d[],Functional,Hide
+Console Messages,/RealOutputs/Console,NT:/AdvantageKit/RealOutputs/Console,string,Functional,Hide
+Other,/RealOutputs/Distance From Target,NT:/AdvantageKit/RealOutputs/Distance From Target,double,Functional,Hide
+Other,/RealOutputs/DistanceToTarget,NT:/AdvantageKit/RealOutputs/DistanceToTarget,double,Functional,Hide
+Drivetrain,/RealOutputs/Drivetrain/AccelerationFaults,NT:/AdvantageKit/RealOutputs/Drivetrain/AccelerationFaults,boolean,Fault,Display
+Shooter,/RealOutputs/Hood Calculate Setpoint,NT:/AdvantageKit/RealOutputs/Hood Calculate Setpoint,double,Functional,Hide
+Shooter,/RealOutputs/Hood/SetpointDeg,NT:/AdvantageKit/RealOutputs/Hood/SetpointDeg,double,Functional,Hide
+Shooter,/RealOutputs/Hood/Voltage,NT:/AdvantageKit/RealOutputs/Hood/Voltage,double,Warning,Display
+Shooter,/RealOutputs/Hood/velocitySetpoint,NT:/AdvantageKit/RealOutputs/Hood/velocitySetpoint,double,Functional,Hide
+Intake,/RealOutputs/Intake/Setpoint,NT:/AdvantageKit/RealOutputs/Intake/Setpoint,double,Functional,Hide
+Climber,/RealOutputs/LinearClimb setpointMeters,NT:/AdvantageKit/RealOutputs/LinearClimb setpointMeters,double,Functional,Hide
+972_Valence_Platform,/RealOutputs/LoggedRobot/FullCycleMS,NT:/AdvantageKit/RealOutputs/LoggedRobot/FullCycleMS,double,Warning,Display
+972_Valence_Platform,/RealOutputs/LoggedRobot/GCCounts,NT:/AdvantageKit/RealOutputs/LoggedRobot/GCCounts,double,Functional,Hide
+972_Valence_Platform,/RealOutputs/LoggedRobot/GCTimeMS,NT:/AdvantageKit/RealOutputs/LoggedRobot/GCTimeMS,double,Functional,Hide
+972_Valence_Platform,/RealOutputs/LoggedRobot/LogPeriodicMS,NT:/AdvantageKit/RealOutputs/LoggedRobot/LogPeriodicMS,double,Functional,Hide
+972_Valence_Platform,/RealOutputs/LoggedRobot/UserCodeMS,NT:/AdvantageKit/RealOutputs/LoggedRobot/UserCodeMS,double,Warning,Display
+972_Valence_Platform,/RealOutputs/Logger/AlertLogMS,NT:/AdvantageKit/RealOutputs/Logger/AlertLogMS,double,Functional,Hide
+972_Valence_Platform,/RealOutputs/Logger/AutoLogMS,NT:/AdvantageKit/RealOutputs/Logger/AutoLogMS,double,Functional,Hide
+972_Valence_Platform,/RealOutputs/Logger/ConduitCaptureMS,NT:/AdvantageKit/RealOutputs/Logger/ConduitCaptureMS,double,Functional,Hide
+972_Valence_Platform,/RealOutputs/Logger/ConduitSaveMS,NT:/AdvantageKit/RealOutputs/Logger/ConduitSaveMS,double,Functional,Hide
+972_Valence_Platform,/RealOutputs/Logger/ConsoleMS,NT:/AdvantageKit/RealOutputs/Logger/ConsoleMS,double,Functional,Hide
+972_Valence_Platform,/RealOutputs/Logger/DashboardInputsMS,NT:/AdvantageKit/RealOutputs/Logger/DashboardInputsMS,double,Functional,Hide
+Drivetrain,/RealOutputs/Logger/DriverStationMS,NT:/AdvantageKit/RealOutputs/Logger/DriverStationMS,double,Functional,Hide
+972_Valence_Platform,/RealOutputs/Logger/EntryUpdateMS,NT:/AdvantageKit/RealOutputs/Logger/EntryUpdateMS,double,Functional,Hide
+972_Valence_Platform,/RealOutputs/Logger/QueuedCycles,NT:/AdvantageKit/RealOutputs/Logger/QueuedCycles,int64,Functional,Hide
+972_Valence_Platform,/RealOutputs/Logger/RadioLogMS,NT:/AdvantageKit/RealOutputs/Logger/RadioLogMS,double,Functional,Hide
+Other,/RealOutputs/Lookahead Pose,NT:/AdvantageKit/RealOutputs/Lookahead Pose,struct:Pose2d,Functional,Hide
+Other,/RealOutputs/Lookahead Pose/translation/x,NT:/AdvantageKit/RealOutputs/Lookahead Pose/translation/x,double,Functional,Hide
+Other,/RealOutputs/Lookahead Pose/translation/y,NT:/AdvantageKit/RealOutputs/Lookahead Pose/translation/y,double,Functional,Hide
+Drivetrain,/RealOutputs/Odometry/Robot,NT:/AdvantageKit/RealOutputs/Odometry/Robot,struct:Pose2d,Functional,Hide
+Drivetrain,/RealOutputs/Odometry/Robot/translation/x,NT:/AdvantageKit/RealOutputs/Odometry/Robot/translation/x,double,Functional,Hide
+Drivetrain,/RealOutputs/Odometry/Robot/translation/y,NT:/AdvantageKit/RealOutputs/Odometry/Robot/translation/y,double,Functional,Hide
+Drivetrain,/RealOutputs/Odometry/Trajectory,NT:/AdvantageKit/RealOutputs/Odometry/Trajectory,struct:Pose2d[],Functional,Hide
+Drivetrain,/RealOutputs/Odometry/TrajectorySetpoint,NT:/AdvantageKit/RealOutputs/Odometry/TrajectorySetpoint,struct:Pose2d,Functional,Hide
+Drivetrain,/RealOutputs/Odometry/TrajectorySetpoint/translation/x,NT:/AdvantageKit/RealOutputs/Odometry/TrajectorySetpoint/translation/x,double,Functional,Hide
+Drivetrain,/RealOutputs/Odometry/TrajectorySetpoint/translation/y,NT:/AdvantageKit/RealOutputs/Odometry/TrajectorySetpoint/translation/y,double,Functional,Hide
+Drivetrain,/RealOutputs/Odometry/module poses,NT:/AdvantageKit/RealOutputs/Odometry/module poses,struct:Pose2d[],Functional,Hide
+972_Valence_Platform,/RealOutputs/PathPlanner/.type,NT:/AdvantageKit/RealOutputs/PathPlanner/.type,string,Functional,Remove
+972_Valence_Platform,/RealOutputs/PathPlanner/errors,NT:/AdvantageKit/RealOutputs/PathPlanner/errors,string[],Fault,Display
+972_Valence_Platform,/RealOutputs/PathPlanner/infos,NT:/AdvantageKit/RealOutputs/PathPlanner/infos,string[],Functional,Hide
+972_Valence_Platform,/RealOutputs/PathPlanner/warnings,NT:/AdvantageKit/RealOutputs/PathPlanner/warnings,string[],Warning,Display
+Vision,/RealOutputs/PhotonAlerts/.type,NT:/AdvantageKit/RealOutputs/PhotonAlerts/.type,string,Functional,Remove
+Vision,/RealOutputs/PhotonAlerts/errors,NT:/AdvantageKit/RealOutputs/PhotonAlerts/errors,string[],Fault,Display
+Vision,/RealOutputs/PhotonAlerts/infos,NT:/AdvantageKit/RealOutputs/PhotonAlerts/infos,string[],Functional,Hide
+Vision,/RealOutputs/PhotonAlerts/warnings,NT:/AdvantageKit/RealOutputs/PhotonAlerts/warnings,string[],Warning,Display
+Shooter,/RealOutputs/Shooter Calculate Velocity,NT:/AdvantageKit/RealOutputs/Shooter Calculate Velocity,double,Functional,Hide
+Shooter,/RealOutputs/Shooter/TargetSpeed,NT:/AdvantageKit/RealOutputs/Shooter/TargetSpeed,double,Functional,Hide
+Shooter,/RealOutputs/Shooter/realVelocity,NT:/AdvantageKit/RealOutputs/Shooter/realVelocity,double,Functional,Hide
+Shooter,/RealOutputs/Shooter/targetVelocity,NT:/AdvantageKit/RealOutputs/Shooter/targetVelocity,double,Functional,Hide
+Other,/RealOutputs/TrenchAlign,NT:/AdvantageKit/RealOutputs/TrenchAlign,boolean,Functional,Hide
+Other,/RealOutputs/TrenchAssist,NT:/AdvantageKit/RealOutputs/TrenchAssist,boolean,Functional,Hide
+Other,/RealOutputs/Turret Calculated Setpoint,NT:/AdvantageKit/RealOutputs/Turret Calculated Setpoint,double,Functional,Hide
+Other,/RealOutputs/Turret/Target Pose,NT:/AdvantageKit/RealOutputs/Turret/Target Pose,struct:Translation2d,Functional,Hide
+Other,/RealOutputs/Turret/Voltage,NT:/AdvantageKit/RealOutputs/Turret/Voltage,double,Warning,Display
+Other,/RealOutputs/Turret/setpointDeg,NT:/AdvantageKit/RealOutputs/Turret/setpointDeg,double,Functional,Hide
+Other,/RealOutputs/desired vel0,NT:/AdvantageKit/RealOutputs/desired vel0,double,Functional,Hide
+Other,/RealOutputs/desired vel1,NT:/AdvantageKit/RealOutputs/desired vel1,double,Functional,Hide
+Other,/RealOutputs/desired vel2,NT:/AdvantageKit/RealOutputs/desired vel2,double,Functional,Hide
+Other,/RealOutputs/desired vel3,NT:/AdvantageKit/RealOutputs/desired vel3,double,Functional,Hide
+Other,/RealOutputs/hello,NT:/AdvantageKit/RealOutputs/hello,boolean,Functional,Hide
+Shooter,/Shooter/ShooterSpeedLeft,NT:/AdvantageKit/Shooter/ShooterSpeedLeft,double,Functional,Hide
+Shooter,/Shooter/ShooterSpeedRight,NT:/AdvantageKit/Shooter/ShooterSpeedRight,double,Functional,Hide
+Shooter,/Spindexer/SpindexerCurrent,NT:/AdvantageKit/Spindexer/SpindexerCurrent,double,Warning,Display
+Shooter,/Spindexer/SpindexerVelocity,NT:/AdvantageKit/Spindexer/SpindexerVelocity,double,Functional,Hide
+Power Subsystem,/SystemStats/BatteryCurrent,NT:/AdvantageKit/SystemStats/BatteryCurrent,double,Warning,Display
+Power Subsystem,/SystemStats/BatteryVoltage,NT:/AdvantageKit/SystemStats/BatteryVoltage,double,Warning,Display
+972_Valence_Platform,/SystemStats/BrownedOut,NT:/AdvantageKit/SystemStats/BrownedOut,boolean,Fault,Display
+972_Valence_Platform,/SystemStats/BrownoutVoltage,NT:/AdvantageKit/SystemStats/BrownoutVoltage,double,Warning,Display
+972_Valence_Platform,/SystemStats/CANBus/OffCount,NT:/AdvantageKit/SystemStats/CANBus/OffCount,int64,Fault,Display
+972_Valence_Platform,/SystemStats/CANBus/ReceiveErrorCount,NT:/AdvantageKit/SystemStats/CANBus/ReceiveErrorCount,int64,Fault,Display
+972_Valence_Platform,/SystemStats/CANBus/TransmitErrorCount,NT:/AdvantageKit/SystemStats/CANBus/TransmitErrorCount,int64,Fault,Display
+972_Valence_Platform,/SystemStats/CANBus/TxFullCount,NT:/AdvantageKit/SystemStats/CANBus/TxFullCount,int64,Warning,Display
+972_Valence_Platform,/SystemStats/CANBus/Utilization,NT:/AdvantageKit/SystemStats/CANBus/Utilization,float,Warning,Display
+972_Valence_Platform,/SystemStats/CPUTempCelsius,NT:/AdvantageKit/SystemStats/CPUTempCelsius,double,Warning,Display
+972_Valence_Platform,/SystemStats/Comments,NT:/AdvantageKit/SystemStats/Comments,string,Functional,Hide
+972_Valence_Platform,/SystemStats/CommsDisableCount,NT:/AdvantageKit/SystemStats/CommsDisableCount,int64,Functional,Hide
+972_Valence_Platform,/SystemStats/EpochTimeMicros,NT:/AdvantageKit/SystemStats/EpochTimeMicros,int64,Functional,Hide
+972_Valence_Platform,/SystemStats/FPGAButton,NT:/AdvantageKit/SystemStats/FPGAButton,boolean,Functional,Hide
+Vision,/SystemStats/FPGARevision,NT:/AdvantageKit/SystemStats/FPGARevision,int64,Functional,Hide
+972_Valence_Platform,/SystemStats/FPGAVersion,NT:/AdvantageKit/SystemStats/FPGAVersion,int64,Functional,Remove
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@2/Connected,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@2/Connected,boolean,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@2/IPAddress,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@2/IPAddress,string,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@2/ProtocolVersion,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@2/ProtocolVersion,raw,Functional,Remove
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@2/RemotePort,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@2/RemotePort,int64,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@3/Connected,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@3/Connected,boolean,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@3/IPAddress,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@3/IPAddress,string,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@3/ProtocolVersion,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@3/ProtocolVersion,raw,Functional,Remove
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@3/RemotePort,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@3/RemotePort,int64,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@5/Connected,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@5/Connected,boolean,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@5/IPAddress,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@5/IPAddress,string,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@5/ProtocolVersion,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@5/ProtocolVersion,raw,Functional,Remove
+972_Valence_Platform,/SystemStats/NTClients/AdvantageScope@5/RemotePort,NT:/AdvantageKit/SystemStats/NTClients/AdvantageScope@5/RemotePort,int64,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/SmartDashboard-NT3@10.9.72.200:57282/Connected,NT:/AdvantageKit/SystemStats/NTClients/SmartDashboard-NT3@10.9.72.200:57282/Connected,boolean,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/SmartDashboard-NT3@10.9.72.200:57282/IPAddress,NT:/AdvantageKit/SystemStats/NTClients/SmartDashboard-NT3@10.9.72.200:57282/IPAddress,string,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/SmartDashboard-NT3@10.9.72.200:57282/ProtocolVersion,NT:/AdvantageKit/SystemStats/NTClients/SmartDashboard-NT3@10.9.72.200:57282/ProtocolVersion,raw,Functional,Remove
+972_Valence_Platform,/SystemStats/NTClients/SmartDashboard-NT3@10.9.72.200:57282/RemotePort,NT:/AdvantageKit/SystemStats/NTClients/SmartDashboard-NT3@10.9.72.200:57282/RemotePort,int64,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonleft@4/Connected,NT:/AdvantageKit/SystemStats/NTClients/photonleft@4/Connected,boolean,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonleft@4/IPAddress,NT:/AdvantageKit/SystemStats/NTClients/photonleft@4/IPAddress,string,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonleft@4/ProtocolVersion,NT:/AdvantageKit/SystemStats/NTClients/photonleft@4/ProtocolVersion,raw,Functional,Remove
+972_Valence_Platform,/SystemStats/NTClients/photonleft@4/RemotePort,NT:/AdvantageKit/SystemStats/NTClients/photonleft@4/RemotePort,int64,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonleft@5/Connected,NT:/AdvantageKit/SystemStats/NTClients/photonleft@5/Connected,boolean,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonleft@5/IPAddress,NT:/AdvantageKit/SystemStats/NTClients/photonleft@5/IPAddress,string,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonleft@5/ProtocolVersion,NT:/AdvantageKit/SystemStats/NTClients/photonleft@5/ProtocolVersion,raw,Functional,Remove
+972_Valence_Platform,/SystemStats/NTClients/photonleft@5/RemotePort,NT:/AdvantageKit/SystemStats/NTClients/photonleft@5/RemotePort,int64,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonright@3/Connected,NT:/AdvantageKit/SystemStats/NTClients/photonright@3/Connected,boolean,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonright@3/IPAddress,NT:/AdvantageKit/SystemStats/NTClients/photonright@3/IPAddress,string,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonright@3/ProtocolVersion,NT:/AdvantageKit/SystemStats/NTClients/photonright@3/ProtocolVersion,raw,Functional,Remove
+972_Valence_Platform,/SystemStats/NTClients/photonright@3/RemotePort,NT:/AdvantageKit/SystemStats/NTClients/photonright@3/RemotePort,int64,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonright@4/Connected,NT:/AdvantageKit/SystemStats/NTClients/photonright@4/Connected,boolean,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonright@4/IPAddress,NT:/AdvantageKit/SystemStats/NTClients/photonright@4/IPAddress,string,Functional,Hide
+972_Valence_Platform,/SystemStats/NTClients/photonright@4/ProtocolVersion,NT:/AdvantageKit/SystemStats/NTClients/photonright@4/ProtocolVersion,raw,Functional,Remove
+972_Valence_Platform,/SystemStats/NTClients/photonright@4/RemotePort,NT:/AdvantageKit/SystemStats/NTClients/photonright@4/RemotePort,int64,Functional,Hide
+972_Valence_Platform,/SystemStats/RSLState,NT:/AdvantageKit/SystemStats/RSLState,boolean,Functional,Hide
+972_Valence_Platform,/SystemStats/SerialNumber,NT:/AdvantageKit/SystemStats/SerialNumber,string,Functional,Hide
+972_Valence_Platform,/SystemStats/SystemActive,NT:/AdvantageKit/SystemStats/SystemActive,boolean,Functional,Hide
+972_Valence_Platform,/SystemStats/SystemTimeValid,NT:/AdvantageKit/SystemStats/SystemTimeValid,boolean,Functional,Hide
+972_Valence_Platform,/SystemStats/TeamNumber,NT:/AdvantageKit/SystemStats/TeamNumber,int64,Functional,Hide
+Other,/Timestamp,NT:/AdvantageKit/Timestamp,int64,Functional,Hide
+Other,/Turret/EncoderLeftRot,NT:/AdvantageKit/Turret/EncoderLeftRot,double,Functional,Hide
+Other,/Turret/EncoderRightRot,NT:/AdvantageKit/Turret/EncoderRightRot,double,Functional,Hide
+Other,/Turret/MotorCurrent,NT:/AdvantageKit/Turret/MotorCurrent,double,Warning,Display
+Other,/Turret/MotorVoltage,NT:/AdvantageKit/Turret/MotorVoltage,double,Warning,Display
+Other,/Turret/PositionDeg,NT:/AdvantageKit/Turret/PositionDeg,double,Functional,Hide
+Other,/Turret/VelocityRadPerSec,NT:/AdvantageKit/Turret/VelocityRadPerSec,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Connected,NT:/AdvantageKit/Vision/CameraBackLeft/Connected,boolean,Functional,Display
+Vision,/Vision/CameraBackLeft/Length,NT:/AdvantageKit/Vision/CameraBackLeft/Length,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results0,NT:/AdvantageKit/Vision/CameraBackLeft/Results0,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results0/capture_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results0/capture_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results0/latency_ms,NT:/AdvantageKit/Vision/CameraBackLeft/Results0/latency_ms,double,Warning,Display
+Vision,/Vision/CameraBackLeft/Results0/nt_publish_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results0/nt_publish_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results0/sequence_id,NT:/AdvantageKit/Vision/CameraBackLeft/Results0/sequence_id,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results0/time_since_last_pong_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results0/time_since_last_pong_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results1,NT:/AdvantageKit/Vision/CameraBackLeft/Results1,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results1/capture_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results1/capture_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results1/latency_ms,NT:/AdvantageKit/Vision/CameraBackLeft/Results1/latency_ms,double,Warning,Display
+Vision,/Vision/CameraBackLeft/Results1/nt_publish_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results1/nt_publish_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results1/sequence_id,NT:/AdvantageKit/Vision/CameraBackLeft/Results1/sequence_id,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results1/time_since_last_pong_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results1/time_since_last_pong_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results2,NT:/AdvantageKit/Vision/CameraBackLeft/Results2,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results2/capture_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results2/capture_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results2/latency_ms,NT:/AdvantageKit/Vision/CameraBackLeft/Results2/latency_ms,double,Warning,Display
+Vision,/Vision/CameraBackLeft/Results2/nt_publish_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results2/nt_publish_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results2/sequence_id,NT:/AdvantageKit/Vision/CameraBackLeft/Results2/sequence_id,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results2/time_since_last_pong_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results2/time_since_last_pong_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results3,NT:/AdvantageKit/Vision/CameraBackLeft/Results3,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results3/capture_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results3/capture_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results3/latency_ms,NT:/AdvantageKit/Vision/CameraBackLeft/Results3/latency_ms,double,Warning,Display
+Vision,/Vision/CameraBackLeft/Results3/nt_publish_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results3/nt_publish_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results3/sequence_id,NT:/AdvantageKit/Vision/CameraBackLeft/Results3/sequence_id,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results3/time_since_last_pong_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results3/time_since_last_pong_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results4,NT:/AdvantageKit/Vision/CameraBackLeft/Results4,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results4/capture_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results4/capture_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results4/latency_ms,NT:/AdvantageKit/Vision/CameraBackLeft/Results4/latency_ms,double,Warning,Display
+Vision,/Vision/CameraBackLeft/Results4/nt_publish_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results4/nt_publish_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results4/sequence_id,NT:/AdvantageKit/Vision/CameraBackLeft/Results4/sequence_id,double,Functional,Hide
+Vision,/Vision/CameraBackLeft/Results4/time_since_last_pong_micros,NT:/AdvantageKit/Vision/CameraBackLeft/Results4/time_since_last_pong_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Connected,NT:/AdvantageKit/Vision/CameraBackRight/Connected,boolean,Functional,Display
+Vision,/Vision/CameraBackRight/Length,NT:/AdvantageKit/Vision/CameraBackRight/Length,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results0,NT:/AdvantageKit/Vision/CameraBackRight/Results0,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraBackRight/Results0/capture_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results0/capture_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results0/latency_ms,NT:/AdvantageKit/Vision/CameraBackRight/Results0/latency_ms,double,Warning,Display
+Vision,/Vision/CameraBackRight/Results0/nt_publish_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results0/nt_publish_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results0/sequence_id,NT:/AdvantageKit/Vision/CameraBackRight/Results0/sequence_id,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results0/time_since_last_pong_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results0/time_since_last_pong_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results1,NT:/AdvantageKit/Vision/CameraBackRight/Results1,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraBackRight/Results1/capture_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results1/capture_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results1/latency_ms,NT:/AdvantageKit/Vision/CameraBackRight/Results1/latency_ms,double,Warning,Display
+Vision,/Vision/CameraBackRight/Results1/nt_publish_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results1/nt_publish_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results1/sequence_id,NT:/AdvantageKit/Vision/CameraBackRight/Results1/sequence_id,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results1/time_since_last_pong_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results1/time_since_last_pong_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results2,NT:/AdvantageKit/Vision/CameraBackRight/Results2,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraBackRight/Results2/capture_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results2/capture_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results2/latency_ms,NT:/AdvantageKit/Vision/CameraBackRight/Results2/latency_ms,double,Warning,Display
+Vision,/Vision/CameraBackRight/Results2/nt_publish_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results2/nt_publish_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results2/sequence_id,NT:/AdvantageKit/Vision/CameraBackRight/Results2/sequence_id,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results2/time_since_last_pong_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results2/time_since_last_pong_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results3,NT:/AdvantageKit/Vision/CameraBackRight/Results3,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraBackRight/Results3/capture_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results3/capture_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results3/latency_ms,NT:/AdvantageKit/Vision/CameraBackRight/Results3/latency_ms,double,Warning,Display
+Vision,/Vision/CameraBackRight/Results3/nt_publish_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results3/nt_publish_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results3/sequence_id,NT:/AdvantageKit/Vision/CameraBackRight/Results3/sequence_id,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results3/time_since_last_pong_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results3/time_since_last_pong_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results4,NT:/AdvantageKit/Vision/CameraBackRight/Results4,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraBackRight/Results4/capture_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results4/capture_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results4/latency_ms,NT:/AdvantageKit/Vision/CameraBackRight/Results4/latency_ms,double,Warning,Display
+Vision,/Vision/CameraBackRight/Results4/nt_publish_timestamp_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results4/nt_publish_timestamp_micros,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results4/sequence_id,NT:/AdvantageKit/Vision/CameraBackRight/Results4/sequence_id,double,Functional,Hide
+Vision,/Vision/CameraBackRight/Results4/time_since_last_pong_micros,NT:/AdvantageKit/Vision/CameraBackRight/Results4/time_since_last_pong_micros,double,Functional,Hide
+Vision,/Vision/CameraFrontLeft/Connected,NT:/AdvantageKit/Vision/CameraFrontLeft/Connected,boolean,Functional,Display
+Vision,/Vision/CameraFrontLeft/Length,NT:/AdvantageKit/Vision/CameraFrontLeft/Length,double,Functional,Hide
+Vision,/Vision/CameraFrontLeft/Results0,NT:/AdvantageKit/Vision/CameraFrontLeft/Results0,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraFrontLeft/Results1,NT:/AdvantageKit/Vision/CameraFrontLeft/Results1,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraFrontLeft/Results2,NT:/AdvantageKit/Vision/CameraFrontLeft/Results2,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraFrontLeft/Results3,NT:/AdvantageKit/Vision/CameraFrontLeft/Results3,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraFrontLeft/Results4,NT:/AdvantageKit/Vision/CameraFrontLeft/Results4,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraFrontRight/Connected,NT:/AdvantageKit/Vision/CameraFrontRight/Connected,boolean,Functional,Display
+Vision,/Vision/CameraFrontRight/Length,NT:/AdvantageKit/Vision/CameraFrontRight/Length,double,Functional,Hide
+Vision,/Vision/CameraFrontRight/Results0,NT:/AdvantageKit/Vision/CameraFrontRight/Results0,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraFrontRight/Results1,NT:/AdvantageKit/Vision/CameraFrontRight/Results1,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraFrontRight/Results2,NT:/AdvantageKit/Vision/CameraFrontRight/Results2,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraFrontRight/Results3,NT:/AdvantageKit/Vision/CameraFrontRight/Results3,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/Vision/CameraFrontRight/Results4,NT:/AdvantageKit/Vision/CameraFrontRight/Results4,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/auto_exposure,NT:/CameraPublisher/CameraBackLeft/Property/auto_exposure,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/backlight_compensation,NT:/CameraPublisher/CameraBackLeft/Property/backlight_compensation,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/brightness,NT:/CameraPublisher/CameraBackLeft/Property/brightness,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/contrast,NT:/CameraPublisher/CameraBackLeft/Property/contrast,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/exposure_dynamic_framerate,NT:/CameraPublisher/CameraBackLeft/Property/exposure_dynamic_framerate,boolean,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/exposure_time_absolute,NT:/CameraPublisher/CameraBackLeft/Property/exposure_time_absolute,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/gain,NT:/CameraPublisher/CameraBackLeft/Property/gain,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/gamma,NT:/CameraPublisher/CameraBackLeft/Property/gamma,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/hue,NT:/CameraPublisher/CameraBackLeft/Property/hue,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/power_line_frequency,NT:/CameraPublisher/CameraBackLeft/Property/power_line_frequency,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/saturation,NT:/CameraPublisher/CameraBackLeft/Property/saturation,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/sharpness,NT:/CameraPublisher/CameraBackLeft/Property/sharpness,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/white_balance_automatic,NT:/CameraPublisher/CameraBackLeft/Property/white_balance_automatic,boolean,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/Property/white_balance_temperature,NT:/CameraPublisher/CameraBackLeft/Property/white_balance_temperature,int64,Warning,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/auto_exposure/choices,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/auto_exposure/choices,string[],Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/auto_exposure/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/auto_exposure/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/auto_exposure/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/auto_exposure/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/auto_exposure/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/auto_exposure/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/auto_exposure/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/auto_exposure/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/backlight_compensation/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/backlight_compensation/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/backlight_compensation/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/backlight_compensation/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/backlight_compensation/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/backlight_compensation/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/backlight_compensation/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/backlight_compensation/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/brightness/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/brightness/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/brightness/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/brightness/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/brightness/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/brightness/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/brightness/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/brightness/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/contrast/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/contrast/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/contrast/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/contrast/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/contrast/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/contrast/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/contrast/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/contrast/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/exposure_time_absolute/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/exposure_time_absolute/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/exposure_time_absolute/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/exposure_time_absolute/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/exposure_time_absolute/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/exposure_time_absolute/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/exposure_time_absolute/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/exposure_time_absolute/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/gain/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/gain/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/gain/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/gain/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/gain/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/gain/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/gain/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/gain/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/gamma/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/gamma/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/gamma/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/gamma/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/gamma/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/gamma/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/gamma/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/gamma/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/hue/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/hue/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/hue/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/hue/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/hue/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/hue/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/hue/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/hue/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/power_line_frequency/choices,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/power_line_frequency/choices,string[],Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/power_line_frequency/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/power_line_frequency/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/power_line_frequency/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/power_line_frequency/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/power_line_frequency/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/power_line_frequency/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/power_line_frequency/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/power_line_frequency/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/saturation/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/saturation/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/saturation/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/saturation/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/saturation/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/saturation/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/saturation/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/saturation/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/sharpness/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/sharpness/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/sharpness/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/sharpness/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/sharpness/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/sharpness/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/sharpness/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/sharpness/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/white_balance_temperature/default,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/white_balance_temperature/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/white_balance_temperature/max,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/white_balance_temperature/max,int64,Warning,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/white_balance_temperature/min,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/white_balance_temperature/min,int64,Warning,Display
+Other,/CameraPublisher/CameraBackLeft/PropertyInfo/white_balance_temperature/step,NT:/CameraPublisher/CameraBackLeft/PropertyInfo/white_balance_temperature/step,int64,Warning,Display
+Other,/CameraPublisher/CameraBackLeft/RawProperty/raw_brightness,NT:/CameraPublisher/CameraBackLeft/RawProperty/raw_brightness,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawProperty/raw_contrast,NT:/CameraPublisher/CameraBackLeft/RawProperty/raw_contrast,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawProperty/raw_exposure_time_absolute,NT:/CameraPublisher/CameraBackLeft/RawProperty/raw_exposure_time_absolute,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawProperty/raw_gain,NT:/CameraPublisher/CameraBackLeft/RawProperty/raw_gain,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawProperty/raw_hue,NT:/CameraPublisher/CameraBackLeft/RawProperty/raw_hue,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawProperty/raw_saturation,NT:/CameraPublisher/CameraBackLeft/RawProperty/raw_saturation,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawProperty/raw_sharpness,NT:/CameraPublisher/CameraBackLeft/RawProperty/raw_sharpness,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_brightness/default,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_brightness/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_brightness/max,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_brightness/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_brightness/min,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_brightness/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_brightness/step,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_brightness/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_contrast/default,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_contrast/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_contrast/max,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_contrast/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_contrast/min,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_contrast/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_contrast/step,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_contrast/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_exposure_time_absolute/default,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_exposure_time_absolute/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_exposure_time_absolute/max,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_exposure_time_absolute/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_exposure_time_absolute/min,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_exposure_time_absolute/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_exposure_time_absolute/step,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_exposure_time_absolute/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_gain/default,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_gain/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_gain/max,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_gain/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_gain/min,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_gain/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_gain/step,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_gain/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_hue/default,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_hue/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_hue/max,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_hue/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_hue/min,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_hue/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_hue/step,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_hue/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_saturation/default,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_saturation/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_saturation/max,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_saturation/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_saturation/min,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_saturation/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_saturation/step,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_saturation/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_sharpness/default,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_sharpness/default,int64,Fault,Display
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_sharpness/max,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_sharpness/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_sharpness/min,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_sharpness/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_sharpness/step,NT:/CameraPublisher/CameraBackLeft/RawPropertyInfo/raw_sharpness/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/connected,NT:/CameraPublisher/CameraBackLeft/connected,boolean,Functional,Display
+Other,/CameraPublisher/CameraBackLeft/description,NT:/CameraPublisher/CameraBackLeft/description,string,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/mode,NT:/CameraPublisher/CameraBackLeft/mode,string,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/modes,NT:/CameraPublisher/CameraBackLeft/modes,string[],Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/source,NT:/CameraPublisher/CameraBackLeft/source,string,Functional,Hide
+Other,/CameraPublisher/CameraBackLeft/streams,NT:/CameraPublisher/CameraBackLeft/streams,string[],Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/auto_exposure,NT:/CameraPublisher/CameraFrontRight/Property/auto_exposure,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/backlight_compensation,NT:/CameraPublisher/CameraFrontRight/Property/backlight_compensation,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/brightness,NT:/CameraPublisher/CameraFrontRight/Property/brightness,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/contrast,NT:/CameraPublisher/CameraFrontRight/Property/contrast,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/exposure_dynamic_framerate,NT:/CameraPublisher/CameraFrontRight/Property/exposure_dynamic_framerate,boolean,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/exposure_time_absolute,NT:/CameraPublisher/CameraFrontRight/Property/exposure_time_absolute,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/gain,NT:/CameraPublisher/CameraFrontRight/Property/gain,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/gamma,NT:/CameraPublisher/CameraFrontRight/Property/gamma,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/hue,NT:/CameraPublisher/CameraFrontRight/Property/hue,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/power_line_frequency,NT:/CameraPublisher/CameraFrontRight/Property/power_line_frequency,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/saturation,NT:/CameraPublisher/CameraFrontRight/Property/saturation,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/sharpness,NT:/CameraPublisher/CameraFrontRight/Property/sharpness,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/white_balance_automatic,NT:/CameraPublisher/CameraFrontRight/Property/white_balance_automatic,boolean,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/Property/white_balance_temperature,NT:/CameraPublisher/CameraFrontRight/Property/white_balance_temperature,int64,Warning,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/auto_exposure/choices,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/auto_exposure/choices,string[],Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/auto_exposure/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/auto_exposure/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/auto_exposure/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/auto_exposure/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/auto_exposure/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/auto_exposure/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/auto_exposure/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/auto_exposure/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/backlight_compensation/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/backlight_compensation/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/backlight_compensation/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/backlight_compensation/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/backlight_compensation/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/backlight_compensation/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/backlight_compensation/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/backlight_compensation/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/brightness/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/brightness/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/brightness/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/brightness/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/brightness/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/brightness/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/brightness/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/brightness/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/contrast/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/contrast/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/contrast/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/contrast/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/contrast/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/contrast/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/contrast/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/contrast/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/exposure_time_absolute/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/exposure_time_absolute/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/exposure_time_absolute/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/exposure_time_absolute/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/exposure_time_absolute/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/exposure_time_absolute/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/exposure_time_absolute/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/exposure_time_absolute/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/gain/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/gain/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/gain/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/gain/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/gain/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/gain/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/gain/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/gain/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/gamma/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/gamma/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/gamma/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/gamma/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/gamma/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/gamma/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/gamma/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/gamma/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/hue/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/hue/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/hue/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/hue/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/hue/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/hue/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/hue/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/hue/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/power_line_frequency/choices,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/power_line_frequency/choices,string[],Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/power_line_frequency/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/power_line_frequency/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/power_line_frequency/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/power_line_frequency/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/power_line_frequency/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/power_line_frequency/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/power_line_frequency/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/power_line_frequency/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/saturation/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/saturation/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/saturation/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/saturation/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/saturation/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/saturation/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/saturation/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/saturation/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/sharpness/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/sharpness/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/sharpness/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/sharpness/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/sharpness/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/sharpness/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/sharpness/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/sharpness/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/white_balance_temperature/default,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/white_balance_temperature/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/white_balance_temperature/max,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/white_balance_temperature/max,int64,Warning,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/white_balance_temperature/min,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/white_balance_temperature/min,int64,Warning,Display
+Other,/CameraPublisher/CameraFrontRight/PropertyInfo/white_balance_temperature/step,NT:/CameraPublisher/CameraFrontRight/PropertyInfo/white_balance_temperature/step,int64,Warning,Display
+Other,/CameraPublisher/CameraFrontRight/RawProperty/raw_brightness,NT:/CameraPublisher/CameraFrontRight/RawProperty/raw_brightness,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawProperty/raw_contrast,NT:/CameraPublisher/CameraFrontRight/RawProperty/raw_contrast,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawProperty/raw_exposure_time_absolute,NT:/CameraPublisher/CameraFrontRight/RawProperty/raw_exposure_time_absolute,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawProperty/raw_gain,NT:/CameraPublisher/CameraFrontRight/RawProperty/raw_gain,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawProperty/raw_hue,NT:/CameraPublisher/CameraFrontRight/RawProperty/raw_hue,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawProperty/raw_saturation,NT:/CameraPublisher/CameraFrontRight/RawProperty/raw_saturation,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawProperty/raw_sharpness,NT:/CameraPublisher/CameraFrontRight/RawProperty/raw_sharpness,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_brightness/default,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_brightness/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_brightness/max,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_brightness/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_brightness/min,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_brightness/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_brightness/step,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_brightness/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_contrast/default,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_contrast/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_contrast/max,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_contrast/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_contrast/min,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_contrast/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_contrast/step,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_contrast/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_exposure_time_absolute/default,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_exposure_time_absolute/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_exposure_time_absolute/max,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_exposure_time_absolute/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_exposure_time_absolute/min,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_exposure_time_absolute/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_exposure_time_absolute/step,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_exposure_time_absolute/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_gain/default,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_gain/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_gain/max,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_gain/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_gain/min,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_gain/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_gain/step,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_gain/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_hue/default,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_hue/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_hue/max,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_hue/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_hue/min,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_hue/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_hue/step,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_hue/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_saturation/default,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_saturation/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_saturation/max,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_saturation/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_saturation/min,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_saturation/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_saturation/step,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_saturation/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_sharpness/default,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_sharpness/default,int64,Fault,Display
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_sharpness/max,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_sharpness/max,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_sharpness/min,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_sharpness/min,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_sharpness/step,NT:/CameraPublisher/CameraFrontRight/RawPropertyInfo/raw_sharpness/step,int64,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/connected,NT:/CameraPublisher/CameraFrontRight/connected,boolean,Functional,Display
+Other,/CameraPublisher/CameraFrontRight/description,NT:/CameraPublisher/CameraFrontRight/description,string,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/mode,NT:/CameraPublisher/CameraFrontRight/mode,string,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/modes,NT:/CameraPublisher/CameraFrontRight/modes,string[],Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/source,NT:/CameraPublisher/CameraFrontRight/source,string,Functional,Hide
+Other,/CameraPublisher/CameraFrontRight/streams,NT:/CameraPublisher/CameraFrontRight/streams,string[],Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/connected,NT:/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/connected,boolean,Functional,Display
+Other,/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/description,NT:/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/description,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/mode,NT:/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/mode,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/modes,NT:/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/modes,string[],Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/source,NT:/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/source,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/streams,NT:/CameraPublisher/photonleft_Port_1181_Input_MJPEG_Server/streams,string[],Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/connected,NT:/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/connected,boolean,Functional,Display
+Other,/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/description,NT:/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/description,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/mode,NT:/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/mode,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/modes,NT:/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/modes,string[],Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/source,NT:/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/source,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/streams,NT:/CameraPublisher/photonleft_Port_1182_Output_MJPEG_Server/streams,string[],Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/connected,NT:/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/connected,boolean,Functional,Display
+Other,/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/description,NT:/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/description,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/mode,NT:/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/mode,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/modes,NT:/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/modes,string[],Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/source,NT:/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/source,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/streams,NT:/CameraPublisher/photonleft_Port_1183_Input_MJPEG_Server/streams,string[],Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/connected,NT:/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/connected,boolean,Functional,Display
+Other,/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/description,NT:/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/description,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/mode,NT:/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/mode,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/modes,NT:/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/modes,string[],Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/source,NT:/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/source,string,Functional,Hide
+Other,/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/streams,NT:/CameraPublisher/photonleft_Port_1184_Output_MJPEG_Server/streams,string[],Functional,Hide
+Other,/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/connected,NT:/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/connected,boolean,Functional,Display
+Other,/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/description,NT:/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/description,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/mode,NT:/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/mode,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/modes,NT:/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/modes,string[],Functional,Hide
+Other,/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/source,NT:/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/source,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/streams,NT:/CameraPublisher/photonright_Port_1181_Input_MJPEG_Server/streams,string[],Functional,Hide
+Other,/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/connected,NT:/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/connected,boolean,Functional,Display
+Other,/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/description,NT:/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/description,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/mode,NT:/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/mode,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/modes,NT:/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/modes,string[],Functional,Hide
+Other,/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/source,NT:/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/source,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/streams,NT:/CameraPublisher/photonright_Port_1182_Output_MJPEG_Server/streams,string[],Functional,Hide
+Other,/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/connected,NT:/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/connected,boolean,Functional,Display
+Other,/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/description,NT:/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/description,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/mode,NT:/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/mode,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/modes,NT:/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/modes,string[],Functional,Hide
+Other,/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/source,NT:/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/source,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/streams,NT:/CameraPublisher/photonright_Port_1183_Input_MJPEG_Server/streams,string[],Functional,Hide
+Other,/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/connected,NT:/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/connected,boolean,Functional,Display
+Other,/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/description,NT:/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/description,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/mode,NT:/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/mode,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/modes,NT:/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/modes,string[],Functional,Hide
+Other,/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/source,NT:/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/source,string,Functional,Hide
+Other,/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/streams,NT:/CameraPublisher/photonright_Port_1184_Output_MJPEG_Server/streams,string[],Functional,Hide
+Other,/FMSInfo/.type,NT:/FMSInfo/.type,string,Functional,Remove
+Other,/FMSInfo/EventName,NT:/FMSInfo/EventName,string,Functional,Hide
+Other,/FMSInfo/FMSControlData,NT:/FMSInfo/FMSControlData,int64,Functional,Hide
+Other,/FMSInfo/GameSpecificMessage,NT:/FMSInfo/GameSpecificMessage,string,Functional,Hide
+Other,/FMSInfo/IsRedAlliance,NT:/FMSInfo/IsRedAlliance,boolean,Functional,Hide
+Other,/FMSInfo/MatchNumber,NT:/FMSInfo/MatchNumber,int64,Functional,Hide
+Other,/FMSInfo/MatchType,NT:/FMSInfo/MatchType,int64,Functional,Remove
+Other,/FMSInfo/ReplayNumber,NT:/FMSInfo/ReplayNumber,int64,Functional,Hide
+Other,/FMSInfo/StationNumber,NT:/FMSInfo/StationNumber,int64,Functional,Hide
+Other,/LiveWindow/.status/LW Enabled,NT:/LiveWindow/.status/LW Enabled,boolean,Functional,Display
+972_Valence_Platform,/PathPlanner/activePath,NT:/PathPlanner/activePath,struct:Pose2d[],Functional,Display
+972_Valence_Platform,/PathPlanner/currentPose,NT:/PathPlanner/currentPose,struct:Pose2d,Warning,Display
+972_Valence_Platform,/PathPlanner/currentPose/translation/x,NT:/PathPlanner/currentPose/translation/x,double,Warning,Display
+972_Valence_Platform,/PathPlanner/currentPose/translation/y,NT:/PathPlanner/currentPose/translation/y,double,Warning,Display
+972_Valence_Platform,/PathPlanner/targetPose,NT:/PathPlanner/targetPose,struct:Pose2d,Functional,Hide
+972_Valence_Platform,/PathPlanner/targetPose/translation/x,NT:/PathPlanner/targetPose/translation/x,double,Functional,Hide
+972_Valence_Platform,/PathPlanner/targetPose/translation/y,NT:/PathPlanner/targetPose/translation/y,double,Functional,Hide
+972_Valence_Platform,/PathPlanner/vel,NT:/PathPlanner/vel,double[],Functional,Hide
+Other,/Preferences/.type,NT:/Preferences/.type,string,Functional,Remove
+Other,/Preferences/RobotId,NT:/Preferences/RobotId,string,Functional,Hide
+Other,/Shuffleboard/.metadata/Selected,NT:/Shuffleboard/.metadata/Selected,string,Functional,Hide
+Other,/Shuffleboard/.recording/FileNameFormat,NT:/Shuffleboard/.recording/FileNameFormat,string,Functional,Hide
+Other,/Shuffleboard/.recording/RecordData,NT:/Shuffleboard/.recording/RecordData,boolean,Functional,Hide
+Other,/SmartDashboard/,NT:/SmartDashboard/,double,Functional,Hide
+972_Valence_Platform,/SmartDashboard/Alerts/.controllable,NT:/SmartDashboard/Alerts/.controllable,boolean,Functional,Hide
+972_Valence_Platform,/SmartDashboard/Alerts/.name,NT:/SmartDashboard/Alerts/.name,string,Functional,Hide
+972_Valence_Platform,/SmartDashboard/Alerts/.type,NT:/SmartDashboard/Alerts/.type,string,Functional,Remove
+972_Valence_Platform,/SmartDashboard/Alerts/errors,NT:/SmartDashboard/Alerts/errors,string[],Fault,Display
+972_Valence_Platform,/SmartDashboard/Alerts/infos,NT:/SmartDashboard/Alerts/infos,string[],Functional,Hide
+972_Valence_Platform,/SmartDashboard/Alerts/warnings,NT:/SmartDashboard/Alerts/warnings,string[],Warning,Display
+Other,/SmartDashboard/CRT Position,NT:/SmartDashboard/CRT Position,double,Functional,Hide
+Climber,/SmartDashboard/Climb Motor_Actual_Meters,NT:/SmartDashboard/Climb Motor_Actual_Meters,double,Functional,Hide
+Climber,/SmartDashboard/Climb Motor_Actual_Rotations,NT:/SmartDashboard/Climb Motor_Actual_Rotations,double,Functional,Hide
+Climber,/SmartDashboard/Climb PID_Setpoint_Rotations,NT:/SmartDashboard/Climb PID_Setpoint_Rotations,double,Functional,Hide
+Climber,/SmartDashboard/Climb Power from PID,NT:/SmartDashboard/Climb Power from PID,double,Functional,Hide
+Climber,/SmartDashboard/Climb/.controllable,NT:/SmartDashboard/Climb/.controllable,boolean,Functional,Hide
+Climber,/SmartDashboard/Climb/.isParented,NT:/SmartDashboard/Climb/.isParented,boolean,Functional,Hide
+Climber,/SmartDashboard/Climb/.name,NT:/SmartDashboard/Climb/.name,string,Functional,Hide
+Climber,/SmartDashboard/Climb/.type,NT:/SmartDashboard/Climb/.type,string,Functional,Remove
+Climber,/SmartDashboard/Climb/interruptBehavior,NT:/SmartDashboard/Climb/interruptBehavior,string,Functional,Hide
+Climber,/SmartDashboard/Climb/running,NT:/SmartDashboard/Climb/running,boolean,Functional,Hide
+Climber,/SmartDashboard/Climb/runsWhenDisabled,NT:/SmartDashboard/Climb/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/Encoder left position,NT:/SmartDashboard/Encoder left position,double,Functional,Hide
+Other,/SmartDashboard/Encoder right position,NT:/SmartDashboard/Encoder right position,double,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/.controllable,NT:/SmartDashboard/Extension Mechanism/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/.name,NT:/SmartDashboard/Extension Mechanism/.name,string,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/.type,NT:/SmartDashboard/Extension Mechanism/.type,string,Functional,Remove
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/.type,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/.type,string,Functional,Remove
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Frame/.type,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Frame/.type,string,Functional,Remove
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Frame/angle,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Frame/angle,double,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Frame/color,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Frame/color,string,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Frame/weight,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Frame/weight,double,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/.type,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/.type,string,Functional,Remove
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/Robot Extension/.type,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/Robot Extension/.type,string,Functional,Remove
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/Robot Extension/angle,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/Robot Extension/angle,double,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/Robot Extension/color,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/Robot Extension/color,string,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/Robot Extension/weight,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/Robot Extension/weight,double,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/angle,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/angle,double,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/color,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/color,string,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/weight,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/Robot Height/weight,double,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/angle,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/angle,double,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/color,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/color,string,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/robotPos/weight,NT:/SmartDashboard/Extension Mechanism/Root/robotPos/weight,double,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/x,NT:/SmartDashboard/Extension Mechanism/Root/x,double,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/Root/y,NT:/SmartDashboard/Extension Mechanism/Root/y,double,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/backgroundColor,NT:/SmartDashboard/Extension Mechanism/backgroundColor,string,Functional,Hide
+Other,/SmartDashboard/Extension Mechanism/dims,NT:/SmartDashboard/Extension Mechanism/dims,double[],Functional,Hide
+Other,/SmartDashboard/Go Down/.controllable,NT:/SmartDashboard/Go Down/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Go Down/.isParented,NT:/SmartDashboard/Go Down/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/Go Down/.name,NT:/SmartDashboard/Go Down/.name,string,Functional,Hide
+Other,/SmartDashboard/Go Down/.type,NT:/SmartDashboard/Go Down/.type,string,Functional,Remove
+Other,/SmartDashboard/Go Down/interruptBehavior,NT:/SmartDashboard/Go Down/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/Go Down/running,NT:/SmartDashboard/Go Down/running,boolean,Functional,Hide
+Other,/SmartDashboard/Go Down/runsWhenDisabled,NT:/SmartDashboard/Go Down/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/Go Up/.controllable,NT:/SmartDashboard/Go Up/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Go Up/.isParented,NT:/SmartDashboard/Go Up/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/Go Up/.name,NT:/SmartDashboard/Go Up/.name,string,Functional,Hide
+Other,/SmartDashboard/Go Up/.type,NT:/SmartDashboard/Go Up/.type,string,Functional,Remove
+Other,/SmartDashboard/Go Up/interruptBehavior,NT:/SmartDashboard/Go Up/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/Go Up/running,NT:/SmartDashboard/Go Up/running,boolean,Functional,Hide
+Other,/SmartDashboard/Go Up/runsWhenDisabled,NT:/SmartDashboard/Go Up/runsWhenDisabled,boolean,Functional,Hide
+Shooter,/SmartDashboard/Hood Offset,NT:/SmartDashboard/Hood Offset,double,Functional,Hide
+972_Valence_Platform,/SmartDashboard/PathPlanner/.controllable,NT:/SmartDashboard/PathPlanner/.controllable,boolean,Functional,Hide
+972_Valence_Platform,/SmartDashboard/PathPlanner/.name,NT:/SmartDashboard/PathPlanner/.name,string,Functional,Hide
+972_Valence_Platform,/SmartDashboard/PathPlanner/.type,NT:/SmartDashboard/PathPlanner/.type,string,Functional,Remove
+972_Valence_Platform,/SmartDashboard/PathPlanner/errors,NT:/SmartDashboard/PathPlanner/errors,string[],Fault,Display
+972_Valence_Platform,/SmartDashboard/PathPlanner/infos,NT:/SmartDashboard/PathPlanner/infos,string[],Functional,Hide
+972_Valence_Platform,/SmartDashboard/PathPlanner/warnings,NT:/SmartDashboard/PathPlanner/warnings,string[],Warning,Display
+Other,/SmartDashboard/Phase Manager State,NT:/SmartDashboard/Phase Manager State,string,Functional,Hide
+Vision,/SmartDashboard/PhotonAlerts/.controllable,NT:/SmartDashboard/PhotonAlerts/.controllable,boolean,Functional,Hide
+Vision,/SmartDashboard/PhotonAlerts/.name,NT:/SmartDashboard/PhotonAlerts/.name,string,Functional,Hide
+Vision,/SmartDashboard/PhotonAlerts/.type,NT:/SmartDashboard/PhotonAlerts/.type,string,Functional,Remove
+Vision,/SmartDashboard/PhotonAlerts/errors,NT:/SmartDashboard/PhotonAlerts/errors,string[],Fault,Display
+Vision,/SmartDashboard/PhotonAlerts/infos,NT:/SmartDashboard/PhotonAlerts/infos,string[],Functional,Hide
+Vision,/SmartDashboard/PhotonAlerts/warnings,NT:/SmartDashboard/PhotonAlerts/warnings,string[],Warning,Display
+Other,/SmartDashboard/RobotID,NT:/SmartDashboard/RobotID,string,Functional,Hide
+Other,/SmartDashboard/Shutdown Orange Pis/.controllable,NT:/SmartDashboard/Shutdown Orange Pis/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Shutdown Orange Pis/.isParented,NT:/SmartDashboard/Shutdown Orange Pis/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/Shutdown Orange Pis/.name,NT:/SmartDashboard/Shutdown Orange Pis/.name,string,Functional,Hide
+Other,/SmartDashboard/Shutdown Orange Pis/.type,NT:/SmartDashboard/Shutdown Orange Pis/.type,string,Functional,Remove
+Other,/SmartDashboard/Shutdown Orange Pis/interruptBehavior,NT:/SmartDashboard/Shutdown Orange Pis/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/Shutdown Orange Pis/running,NT:/SmartDashboard/Shutdown Orange Pis/running,boolean,Functional,Hide
+Other,/SmartDashboard/Shutdown Orange Pis/runsWhenDisabled,NT:/SmartDashboard/Shutdown Orange Pis/runsWhenDisabled,boolean,Functional,Hide
+Shooter,/SmartDashboard/Spindexer Ball Count,NT:/SmartDashboard/Spindexer Ball Count,double,Functional,Hide
+Other,/SmartDashboard/Start turret calibration/.controllable,NT:/SmartDashboard/Start turret calibration/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Start turret calibration/.isParented,NT:/SmartDashboard/Start turret calibration/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/Start turret calibration/.name,NT:/SmartDashboard/Start turret calibration/.name,string,Functional,Hide
+Other,/SmartDashboard/Start turret calibration/.type,NT:/SmartDashboard/Start turret calibration/.type,string,Functional,Remove
+Other,/SmartDashboard/Start turret calibration/interruptBehavior,NT:/SmartDashboard/Start turret calibration/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/Start turret calibration/running,NT:/SmartDashboard/Start turret calibration/running,boolean,Functional,Hide
+Other,/SmartDashboard/Start turret calibration/runsWhenDisabled,NT:/SmartDashboard/Start turret calibration/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/Stop turret calibration/.controllable,NT:/SmartDashboard/Stop turret calibration/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Stop turret calibration/.isParented,NT:/SmartDashboard/Stop turret calibration/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/Stop turret calibration/.name,NT:/SmartDashboard/Stop turret calibration/.name,string,Functional,Hide
+Other,/SmartDashboard/Stop turret calibration/.type,NT:/SmartDashboard/Stop turret calibration/.type,string,Functional,Remove
+Other,/SmartDashboard/Stop turret calibration/interruptBehavior,NT:/SmartDashboard/Stop turret calibration/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/Stop turret calibration/running,NT:/SmartDashboard/Stop turret calibration/running,boolean,Functional,Hide
+Other,/SmartDashboard/Stop turret calibration/runsWhenDisabled,NT:/SmartDashboard/Stop turret calibration/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/TOF Adjustment,NT:/SmartDashboard/TOF Adjustment,double,Functional,Hide
+Shooter,/SmartDashboard/Turn on shooter/.controllable,NT:/SmartDashboard/Turn on shooter/.controllable,boolean,Functional,Hide
+Shooter,/SmartDashboard/Turn on shooter/.isParented,NT:/SmartDashboard/Turn on shooter/.isParented,boolean,Functional,Hide
+Shooter,/SmartDashboard/Turn on shooter/.name,NT:/SmartDashboard/Turn on shooter/.name,string,Functional,Hide
+Shooter,/SmartDashboard/Turn on shooter/.type,NT:/SmartDashboard/Turn on shooter/.type,string,Functional,Remove
+Shooter,/SmartDashboard/Turn on shooter/interruptBehavior,NT:/SmartDashboard/Turn on shooter/interruptBehavior,string,Functional,Hide
+Shooter,/SmartDashboard/Turn on shooter/running,NT:/SmartDashboard/Turn on shooter/running,boolean,Functional,Hide
+Shooter,/SmartDashboard/Turn on shooter/runsWhenDisabled,NT:/SmartDashboard/Turn on shooter/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to -200/.controllable,NT:/SmartDashboard/Turn to -200/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to -200/.isParented,NT:/SmartDashboard/Turn to -200/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to -200/.name,NT:/SmartDashboard/Turn to -200/.name,string,Functional,Hide
+Other,/SmartDashboard/Turn to -200/.type,NT:/SmartDashboard/Turn to -200/.type,string,Functional,Remove
+Other,/SmartDashboard/Turn to -200/interruptBehavior,NT:/SmartDashboard/Turn to -200/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/Turn to -200/running,NT:/SmartDashboard/Turn to -200/running,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to -200/runsWhenDisabled,NT:/SmartDashboard/Turn to -200/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to -90/.controllable,NT:/SmartDashboard/Turn to -90/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to -90/.isParented,NT:/SmartDashboard/Turn to -90/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to -90/.name,NT:/SmartDashboard/Turn to -90/.name,string,Functional,Hide
+Other,/SmartDashboard/Turn to -90/.type,NT:/SmartDashboard/Turn to -90/.type,string,Functional,Remove
+Other,/SmartDashboard/Turn to -90/interruptBehavior,NT:/SmartDashboard/Turn to -90/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/Turn to -90/running,NT:/SmartDashboard/Turn to -90/running,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to -90/runsWhenDisabled,NT:/SmartDashboard/Turn to -90/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 0/.controllable,NT:/SmartDashboard/Turn to 0/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 0/.isParented,NT:/SmartDashboard/Turn to 0/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 0/.name,NT:/SmartDashboard/Turn to 0/.name,string,Functional,Hide
+Other,/SmartDashboard/Turn to 0/.type,NT:/SmartDashboard/Turn to 0/.type,string,Functional,Remove
+Other,/SmartDashboard/Turn to 0/interruptBehavior,NT:/SmartDashboard/Turn to 0/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/Turn to 0/running,NT:/SmartDashboard/Turn to 0/running,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 0/runsWhenDisabled,NT:/SmartDashboard/Turn to 0/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 200/.controllable,NT:/SmartDashboard/Turn to 200/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 200/.isParented,NT:/SmartDashboard/Turn to 200/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 200/.name,NT:/SmartDashboard/Turn to 200/.name,string,Functional,Hide
+Other,/SmartDashboard/Turn to 200/.type,NT:/SmartDashboard/Turn to 200/.type,string,Functional,Remove
+Other,/SmartDashboard/Turn to 200/interruptBehavior,NT:/SmartDashboard/Turn to 200/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/Turn to 200/running,NT:/SmartDashboard/Turn to 200/running,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 200/runsWhenDisabled,NT:/SmartDashboard/Turn to 200/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 90/.controllable,NT:/SmartDashboard/Turn to 90/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 90/.isParented,NT:/SmartDashboard/Turn to 90/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 90/.name,NT:/SmartDashboard/Turn to 90/.name,string,Functional,Hide
+Other,/SmartDashboard/Turn to 90/.type,NT:/SmartDashboard/Turn to 90/.type,string,Functional,Remove
+Other,/SmartDashboard/Turn to 90/interruptBehavior,NT:/SmartDashboard/Turn to 90/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/Turn to 90/running,NT:/SmartDashboard/Turn to 90/running,boolean,Functional,Hide
+Other,/SmartDashboard/Turn to 90/runsWhenDisabled,NT:/SmartDashboard/Turn to 90/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/Turret Mech/.controllable,NT:/SmartDashboard/Turret Mech/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/Turret Mech/.name,NT:/SmartDashboard/Turret Mech/.name,string,Functional,Hide
+Other,/SmartDashboard/Turret Mech/.type,NT:/SmartDashboard/Turret Mech/.type,string,Functional,Remove
+Other,/SmartDashboard/Turret Mech/backgroundColor,NT:/SmartDashboard/Turret Mech/backgroundColor,string,Functional,Hide
+Other,/SmartDashboard/Turret Mech/dims,NT:/SmartDashboard/Turret Mech/dims,double[],Functional,Hide
+Other,/SmartDashboard/Turret Mech/turret/barrel/.type,NT:/SmartDashboard/Turret Mech/turret/barrel/.type,string,Functional,Remove
+Other,/SmartDashboard/Turret Mech/turret/barrel/angle,NT:/SmartDashboard/Turret Mech/turret/barrel/angle,double,Functional,Hide
+Other,/SmartDashboard/Turret Mech/turret/barrel/color,NT:/SmartDashboard/Turret Mech/turret/barrel/color,string,Functional,Hide
+Other,/SmartDashboard/Turret Mech/turret/barrel/weight,NT:/SmartDashboard/Turret Mech/turret/barrel/weight,double,Functional,Hide
+Other,/SmartDashboard/Turret Mech/turret/x,NT:/SmartDashboard/Turret Mech/turret/x,double,Functional,Hide
+Other,/SmartDashboard/Turret Mech/turret/y,NT:/SmartDashboard/Turret Mech/turret/y,double,Functional,Hide
+Other,/SmartDashboard/Turret Offset,NT:/SmartDashboard/Turret Offset,double,Functional,Hide
+Other,/SmartDashboard/Turret position,NT:/SmartDashboard/Turret position,double,Functional,Hide
+Other,/SmartDashboard/max/.controllable,NT:/SmartDashboard/max/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/max/.isParented,NT:/SmartDashboard/max/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/max/.name,NT:/SmartDashboard/max/.name,string,Functional,Hide
+Other,/SmartDashboard/max/.type,NT:/SmartDashboard/max/.type,string,Functional,Remove
+Other,/SmartDashboard/max/interruptBehavior,NT:/SmartDashboard/max/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/max/running,NT:/SmartDashboard/max/running,boolean,Functional,Hide
+Other,/SmartDashboard/max/runsWhenDisabled,NT:/SmartDashboard/max/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/medium/.controllable,NT:/SmartDashboard/medium/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/medium/.isParented,NT:/SmartDashboard/medium/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/medium/.name,NT:/SmartDashboard/medium/.name,string,Functional,Hide
+Other,/SmartDashboard/medium/.type,NT:/SmartDashboard/medium/.type,string,Functional,Remove
+Other,/SmartDashboard/medium/interruptBehavior,NT:/SmartDashboard/medium/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/medium/running,NT:/SmartDashboard/medium/running,boolean,Functional,Hide
+Other,/SmartDashboard/medium/runsWhenDisabled,NT:/SmartDashboard/medium/runsWhenDisabled,boolean,Functional,Hide
+Other,/SmartDashboard/min/.controllable,NT:/SmartDashboard/min/.controllable,boolean,Functional,Hide
+Other,/SmartDashboard/min/.isParented,NT:/SmartDashboard/min/.isParented,boolean,Functional,Hide
+Other,/SmartDashboard/min/.name,NT:/SmartDashboard/min/.name,string,Functional,Hide
+Other,/SmartDashboard/min/.type,NT:/SmartDashboard/min/.type,string,Functional,Remove
+Other,/SmartDashboard/min/interruptBehavior,NT:/SmartDashboard/min/interruptBehavior,string,Functional,Hide
+Other,/SmartDashboard/min/running,NT:/SmartDashboard/min/running,boolean,Functional,Hide
+Other,/SmartDashboard/min/runsWhenDisabled,NT:/SmartDashboard/min/runsWhenDisabled,boolean,Functional,Hide
+Shooter,/SmartDashboard/shooter power modifier,NT:/SmartDashboard/shooter power modifier,double,Functional,Hide
+Vision,/photonvision/.timesync/photonleft/offset_us,NT:/photonvision/.timesync/photonleft/offset_us,int64,Functional,Hide
+Vision,/photonvision/.timesync/photonleft/ping_tx_count,NT:/photonvision/.timesync/photonleft/ping_tx_count,int64,Functional,Hide
+Vision,/photonvision/.timesync/photonleft/pong_rx_count,NT:/photonvision/.timesync/photonleft/pong_rx_count,int64,Functional,Hide
+Vision,/photonvision/.timesync/photonleft/pong_rx_time_us,NT:/photonvision/.timesync/photonleft/pong_rx_time_us,int64,Functional,Hide
+Vision,/photonvision/.timesync/photonleft/rtt2_us,NT:/photonvision/.timesync/photonleft/rtt2_us,int64,Functional,Hide
+Vision,/photonvision/.timesync/photonright/offset_us,NT:/photonvision/.timesync/photonright/offset_us,int64,Functional,Hide
+Vision,/photonvision/.timesync/photonright/ping_tx_count,NT:/photonvision/.timesync/photonright/ping_tx_count,int64,Functional,Hide
+Vision,/photonvision/.timesync/photonright/pong_rx_count,NT:/photonvision/.timesync/photonright/pong_rx_count,int64,Functional,Hide
+Vision,/photonvision/.timesync/photonright/pong_rx_time_us,NT:/photonvision/.timesync/photonright/pong_rx_time_us,int64,Functional,Hide
+Vision,/photonvision/.timesync/photonright/rtt2_us,NT:/photonvision/.timesync/photonright/rtt2_us,int64,Functional,Hide
+Vision,/photonvision//metrics/photonleft,NT:/photonvision//metrics/photonleft,proto:photonvision.proto.ProtobufDeviceMetrics,Functional,Hide
+Vision,/photonvision//metrics/photonright,NT:/photonvision//metrics/photonright,proto:photonvision.proto.ProtobufDeviceMetrics,Functional,Hide
+Vision,/photonvision/CameraBackLeft/cameraDistortion,NT:/photonvision/CameraBackLeft/cameraDistortion,double[],Functional,Hide
+Vision,/photonvision/CameraBackLeft/cameraIntrinsics,NT:/photonvision/CameraBackLeft/cameraIntrinsics,double[],Functional,Hide
+Drivetrain,/photonvision/CameraBackLeft/driverMode,NT:/photonvision/CameraBackLeft/driverMode,boolean,Functional,Hide
+Drivetrain,/photonvision/CameraBackLeft/driverModeRequest,NT:/photonvision/CameraBackLeft/driverModeRequest,boolean,Functional,Hide
+Vision,/photonvision/CameraBackLeft/fps,NT:/photonvision/CameraBackLeft/fps,double,Functional,Hide
+Vision,/photonvision/CameraBackLeft/fpsLimit,NT:/photonvision/CameraBackLeft/fpsLimit,int64,Warning,Display
+Vision,/photonvision/CameraBackLeft/fpsLimitRequest,NT:/photonvision/CameraBackLeft/fpsLimitRequest,int64,Warning,Display
+Vision,/photonvision/CameraBackLeft/hasTarget,NT:/photonvision/CameraBackLeft/hasTarget,boolean,Functional,Hide
+Vision,/photonvision/CameraBackLeft/heartbeat,NT:/photonvision/CameraBackLeft/heartbeat,int64,Functional,Display
+Vision,/photonvision/CameraBackLeft/inputSaveImgCmd,NT:/photonvision/CameraBackLeft/inputSaveImgCmd,int64,Functional,Hide
+Vision,/photonvision/CameraBackLeft/latencyMillis,NT:/photonvision/CameraBackLeft/latencyMillis,double,Warning,Display
+Vision,/photonvision/CameraBackLeft/outputSaveImgCmd,NT:/photonvision/CameraBackLeft/outputSaveImgCmd,int64,Functional,Hide
+Vision,/photonvision/CameraBackLeft/pipelineIndexRequest,NT:/photonvision/CameraBackLeft/pipelineIndexRequest,int64,Functional,Hide
+Vision,/photonvision/CameraBackLeft/pipelineIndexState,NT:/photonvision/CameraBackLeft/pipelineIndexState,int64,Functional,Hide
+Vision,/photonvision/CameraBackLeft/rawBytes,NT:/photonvision/CameraBackLeft/rawBytes,photonstruct:PhotonPipelineResult:4b2ff16a964b5e2bf04be0c1454d91c4,Functional,Hide
+Vision,/photonvision/CameraBackLeft/result_proto,NT:/photonvision/CameraBackLeft/result_proto,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/photonvision/CameraBackLeft/targetArea,NT:/photonvision/CameraBackLeft/targetArea,double,Functional,Hide
+Vision,/photonvision/CameraBackLeft/targetPitch,NT:/photonvision/CameraBackLeft/targetPitch,double,Functional,Hide
+Vision,/photonvision/CameraBackLeft/targetPixelsX,NT:/photonvision/CameraBackLeft/targetPixelsX,double,Functional,Hide
+Vision,/photonvision/CameraBackLeft/targetPixelsY,NT:/photonvision/CameraBackLeft/targetPixelsY,double,Functional,Hide
+Vision,/photonvision/CameraBackLeft/targetPose,NT:/photonvision/CameraBackLeft/targetPose,struct:Transform3d,Functional,Hide
+Vision,/photonvision/CameraBackLeft/targetSkew,NT:/photonvision/CameraBackLeft/targetSkew,double,Functional,Hide
+Vision,/photonvision/CameraBackLeft/targetYaw,NT:/photonvision/CameraBackLeft/targetYaw,double,Functional,Hide
+Vision,/photonvision/CameraBackRight/cameraDistortion,NT:/photonvision/CameraBackRight/cameraDistortion,double[],Functional,Hide
+Vision,/photonvision/CameraBackRight/cameraIntrinsics,NT:/photonvision/CameraBackRight/cameraIntrinsics,double[],Functional,Hide
+Drivetrain,/photonvision/CameraBackRight/driverMode,NT:/photonvision/CameraBackRight/driverMode,boolean,Functional,Hide
+Drivetrain,/photonvision/CameraBackRight/driverModeRequest,NT:/photonvision/CameraBackRight/driverModeRequest,boolean,Functional,Hide
+Vision,/photonvision/CameraBackRight/fps,NT:/photonvision/CameraBackRight/fps,double,Functional,Hide
+Vision,/photonvision/CameraBackRight/fpsLimit,NT:/photonvision/CameraBackRight/fpsLimit,int64,Warning,Display
+Vision,/photonvision/CameraBackRight/fpsLimitRequest,NT:/photonvision/CameraBackRight/fpsLimitRequest,int64,Warning,Display
+Vision,/photonvision/CameraBackRight/hasTarget,NT:/photonvision/CameraBackRight/hasTarget,boolean,Functional,Hide
+Vision,/photonvision/CameraBackRight/heartbeat,NT:/photonvision/CameraBackRight/heartbeat,int64,Functional,Display
+Vision,/photonvision/CameraBackRight/inputSaveImgCmd,NT:/photonvision/CameraBackRight/inputSaveImgCmd,int64,Functional,Hide
+Vision,/photonvision/CameraBackRight/latencyMillis,NT:/photonvision/CameraBackRight/latencyMillis,double,Warning,Display
+Vision,/photonvision/CameraBackRight/outputSaveImgCmd,NT:/photonvision/CameraBackRight/outputSaveImgCmd,int64,Functional,Hide
+Vision,/photonvision/CameraBackRight/pipelineIndexRequest,NT:/photonvision/CameraBackRight/pipelineIndexRequest,int64,Functional,Hide
+Vision,/photonvision/CameraBackRight/pipelineIndexState,NT:/photonvision/CameraBackRight/pipelineIndexState,int64,Functional,Hide
+Vision,/photonvision/CameraBackRight/rawBytes,NT:/photonvision/CameraBackRight/rawBytes,photonstruct:PhotonPipelineResult:4b2ff16a964b5e2bf04be0c1454d91c4,Functional,Hide
+Vision,/photonvision/CameraBackRight/result_proto,NT:/photonvision/CameraBackRight/result_proto,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/photonvision/CameraBackRight/targetArea,NT:/photonvision/CameraBackRight/targetArea,double,Functional,Hide
+Vision,/photonvision/CameraBackRight/targetPitch,NT:/photonvision/CameraBackRight/targetPitch,double,Functional,Hide
+Vision,/photonvision/CameraBackRight/targetPixelsX,NT:/photonvision/CameraBackRight/targetPixelsX,double,Functional,Hide
+Vision,/photonvision/CameraBackRight/targetPixelsY,NT:/photonvision/CameraBackRight/targetPixelsY,double,Functional,Hide
+Vision,/photonvision/CameraBackRight/targetPose,NT:/photonvision/CameraBackRight/targetPose,struct:Transform3d,Functional,Hide
+Vision,/photonvision/CameraBackRight/targetSkew,NT:/photonvision/CameraBackRight/targetSkew,double,Functional,Hide
+Vision,/photonvision/CameraBackRight/targetYaw,NT:/photonvision/CameraBackRight/targetYaw,double,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/cameraDistortion,NT:/photonvision/CameraFrontLeft/cameraDistortion,double[],Functional,Hide
+Vision,/photonvision/CameraFrontLeft/cameraIntrinsics,NT:/photonvision/CameraFrontLeft/cameraIntrinsics,double[],Functional,Hide
+Drivetrain,/photonvision/CameraFrontLeft/driverMode,NT:/photonvision/CameraFrontLeft/driverMode,boolean,Functional,Hide
+Drivetrain,/photonvision/CameraFrontLeft/driverModeRequest,NT:/photonvision/CameraFrontLeft/driverModeRequest,boolean,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/fps,NT:/photonvision/CameraFrontLeft/fps,double,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/fpsLimit,NT:/photonvision/CameraFrontLeft/fpsLimit,int64,Warning,Display
+Vision,/photonvision/CameraFrontLeft/fpsLimitRequest,NT:/photonvision/CameraFrontLeft/fpsLimitRequest,int64,Warning,Display
+Vision,/photonvision/CameraFrontLeft/hasTarget,NT:/photonvision/CameraFrontLeft/hasTarget,boolean,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/heartbeat,NT:/photonvision/CameraFrontLeft/heartbeat,int64,Functional,Display
+Vision,/photonvision/CameraFrontLeft/inputSaveImgCmd,NT:/photonvision/CameraFrontLeft/inputSaveImgCmd,int64,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/latencyMillis,NT:/photonvision/CameraFrontLeft/latencyMillis,double,Warning,Display
+Vision,/photonvision/CameraFrontLeft/outputSaveImgCmd,NT:/photonvision/CameraFrontLeft/outputSaveImgCmd,int64,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/pipelineIndexRequest,NT:/photonvision/CameraFrontLeft/pipelineIndexRequest,int64,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/pipelineIndexState,NT:/photonvision/CameraFrontLeft/pipelineIndexState,int64,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/rawBytes,NT:/photonvision/CameraFrontLeft/rawBytes,photonstruct:PhotonPipelineResult:4b2ff16a964b5e2bf04be0c1454d91c4,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/result_proto,NT:/photonvision/CameraFrontLeft/result_proto,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/targetArea,NT:/photonvision/CameraFrontLeft/targetArea,double,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/targetPitch,NT:/photonvision/CameraFrontLeft/targetPitch,double,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/targetPixelsX,NT:/photonvision/CameraFrontLeft/targetPixelsX,double,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/targetPixelsY,NT:/photonvision/CameraFrontLeft/targetPixelsY,double,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/targetPose,NT:/photonvision/CameraFrontLeft/targetPose,struct:Transform3d,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/targetSkew,NT:/photonvision/CameraFrontLeft/targetSkew,double,Functional,Hide
+Vision,/photonvision/CameraFrontLeft/targetYaw,NT:/photonvision/CameraFrontLeft/targetYaw,double,Functional,Hide
+Vision,/photonvision/CameraFrontRight/cameraDistortion,NT:/photonvision/CameraFrontRight/cameraDistortion,double[],Functional,Hide
+Vision,/photonvision/CameraFrontRight/cameraIntrinsics,NT:/photonvision/CameraFrontRight/cameraIntrinsics,double[],Functional,Hide
+Drivetrain,/photonvision/CameraFrontRight/driverMode,NT:/photonvision/CameraFrontRight/driverMode,boolean,Functional,Hide
+Drivetrain,/photonvision/CameraFrontRight/driverModeRequest,NT:/photonvision/CameraFrontRight/driverModeRequest,boolean,Functional,Hide
+Vision,/photonvision/CameraFrontRight/fps,NT:/photonvision/CameraFrontRight/fps,double,Functional,Hide
+Vision,/photonvision/CameraFrontRight/fpsLimit,NT:/photonvision/CameraFrontRight/fpsLimit,int64,Warning,Display
+Vision,/photonvision/CameraFrontRight/fpsLimitRequest,NT:/photonvision/CameraFrontRight/fpsLimitRequest,int64,Warning,Display
+Vision,/photonvision/CameraFrontRight/hasTarget,NT:/photonvision/CameraFrontRight/hasTarget,boolean,Functional,Hide
+Vision,/photonvision/CameraFrontRight/heartbeat,NT:/photonvision/CameraFrontRight/heartbeat,int64,Functional,Display
+Vision,/photonvision/CameraFrontRight/inputSaveImgCmd,NT:/photonvision/CameraFrontRight/inputSaveImgCmd,int64,Functional,Hide
+Vision,/photonvision/CameraFrontRight/latencyMillis,NT:/photonvision/CameraFrontRight/latencyMillis,double,Warning,Display
+Vision,/photonvision/CameraFrontRight/outputSaveImgCmd,NT:/photonvision/CameraFrontRight/outputSaveImgCmd,int64,Functional,Hide
+Vision,/photonvision/CameraFrontRight/pipelineIndexRequest,NT:/photonvision/CameraFrontRight/pipelineIndexRequest,int64,Functional,Hide
+Vision,/photonvision/CameraFrontRight/pipelineIndexState,NT:/photonvision/CameraFrontRight/pipelineIndexState,int64,Functional,Hide
+Vision,/photonvision/CameraFrontRight/rawBytes,NT:/photonvision/CameraFrontRight/rawBytes,photonstruct:PhotonPipelineResult:4b2ff16a964b5e2bf04be0c1454d91c4,Functional,Hide
+Vision,/photonvision/CameraFrontRight/result_proto,NT:/photonvision/CameraFrontRight/result_proto,proto:photonvision.proto.ProtobufPhotonPipelineResult,Functional,Hide
+Vision,/photonvision/CameraFrontRight/targetArea,NT:/photonvision/CameraFrontRight/targetArea,double,Functional,Hide
+Vision,/photonvision/CameraFrontRight/targetPitch,NT:/photonvision/CameraFrontRight/targetPitch,double,Functional,Hide
+Vision,/photonvision/CameraFrontRight/targetPixelsX,NT:/photonvision/CameraFrontRight/targetPixelsX,double,Functional,Hide
+Vision,/photonvision/CameraFrontRight/targetPixelsY,NT:/photonvision/CameraFrontRight/targetPixelsY,double,Functional,Hide
+Vision,/photonvision/CameraFrontRight/targetPose,NT:/photonvision/CameraFrontRight/targetPose,struct:Transform3d,Functional,Hide
+Vision,/photonvision/CameraFrontRight/targetSkew,NT:/photonvision/CameraFrontRight/targetSkew,double,Functional,Hide
+Vision,/photonvision/CameraFrontRight/targetYaw,NT:/photonvision/CameraFrontRight/targetYaw,double,Functional,Hide
+Vision,/photonvision/buildDate,NT:/photonvision/buildDate,string,Functional,Hide
+Vision,/photonvision/coprocessors/DE-95-60-B5-6A-6E/cameraNames,NT:/photonvision/coprocessors/DE-95-60-B5-6A-6E/cameraNames,string[],Functional,Hide
+Vision,/photonvision/coprocessors/DE-95-60-B5-6A-6E/hostname,NT:/photonvision/coprocessors/DE-95-60-B5-6A-6E/hostname,string,Functional,Remove
+Vision,/photonvision/ledModeRequest,NT:/photonvision/ledModeRequest,int64,Functional,Hide
+Vision,/photonvision/ledModeState,NT:/photonvision/ledModeState,int64,Functional,Hide
+Vision,/photonvision/version,NT:/photonvision/version,string,Functional,Remove
